@@ -1,5 +1,7 @@
 # Migração Dantzk BUILDS → Vercel
 
+Registro atualizado do projeto e pendências: [VAULT.md](VAULT.md).
+
 Projeto Vercel: dantzk/dantzk-builds (`prj_dHEyEonwWInnRYdnItywIUwWnUu4`).
 
 Esta cópia é independente do Sites. O site antigo permanece disponível durante a migração.
