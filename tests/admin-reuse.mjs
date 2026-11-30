@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const nodes=new Map();
+function node(id){if(!nodes.has(id))nodes.set(id,{value:'',innerHTML:'',hidden:false,disabled:false,textContent:'',querySelectorAll:()=>[],focus(){},scrollIntoView(){},removeAttribute(){}});return nodes.get(id)}
+const form=node('#admin-build-form');form.addEventListener=()=>{};form.elements=Object.fromEntries(['ultraId','name','role','weapon','armor','helm','cape','combo'].map(k=>[k,{value:'',focus(){}}]));form.reset=()=>{for(const el of Object.values(form.elements))el.value=''};
+let rows=[],savedPayload;
+const context=vm.createContext({console,structuredClone,crypto:{randomUUID:()=> 'new-copy-id'},URL:{revokeObjectURL(){}},document:{querySelector:node,querySelectorAll:()=>[]},window:{},location:{replace(){}},BuildConsumables:{fromBuild:b=>({items:b.consumables||[],gear:b.gear||''})},ConsumablesEditor:{set(items){rows=structuredClone(items)},get(){return structuredClone(rows)}},FormData:class{constructor(form){this.entries=Object.entries(form.elements).map(([k,v])=>[k,v.value])}*[Symbol.iterator](){yield* this.entries}},fetch:async(path,options)=>{savedPayload=JSON.parse(options.body);return{ok:true,json:async()=>({version:8,builds:savedPayload.builds,ultras:[{id:'speaker',name:'Speaker'},{id:'dage',name:'Dage'}]})}}});
+let script=fs.readFileSync('public/admin.js','utf8');
+script=script.replace(/\(async\(\)=>\{try\{const session=await api\('\/api\/auth\/session'\)[\s\S]*?\}\)\(\);/,'');
+vm.runInContext(script,context);
+const original={id:'original',ultraId:'speaker',name:'Example',role:'DPS',description:'Original',image:'/media/123',weapon:'Ravenous',armor:'Lucky',helm:'Forge',cape:'Penitence',combo:'Review timings',gear:'Other item',consumables:[{type:'scroll',name:'Scroll of Enrage'}]};
+context.fixture=structuredClone(original);
+vm.runInContext("ultras=[{id:'speaker',name:'Speaker'},{id:'dage',name:'Dage'}];catalog=[fixture];version=7;list()",context);
+assert(node('#admin-list').innerHTML.includes('data-ultra-group="speaker"'));
+assert(node('#admin-list').innerHTML.includes('data-ultra-group="dage"'));
+node('#admin-ultra-filter').value='dage';node('#admin-ultra-filter').onchange();
+assert(!node('#admin-list').innerHTML.includes('data-ultra-group="speaker"'));
+node('#reuse-source').value='original';node('#reuse-destination').value='dage';node('#reuse-role').value='SUP';node('#prepare-reuse').onclick();
+assert.equal(form.elements.ultraId.value,'dage');assert.equal(form.elements.role.value,'SUP');assert.equal(form.elements.weapon.value,'Ravenous');assert.equal(node('#admin-delete').hidden,true);assert.equal(savedPayload,undefined);
+rows[0].name='Changed copy';form.elements.combo.value='Dage timing';
+await form.onsubmit({preventDefault(){}});
+assert.equal(savedPayload.builds.length,2);assert.equal(savedPayload.version,7);assert.deepEqual(JSON.parse(JSON.stringify(savedPayload.builds[0])),original);
+const copy=savedPayload.builds[1];assert.equal(copy.id,'new-copy-id');assert.equal(copy.ultraId,'dage');assert.equal(copy.role,'SUP');assert.equal(copy.combo,'Dage timing');assert.equal(copy.image,'');assert.equal(copy.description,original.description);assert.equal(copy.gear,original.gear);assert.equal(copy.consumables[0].name,'Changed copy');
+console.log('ADM: grouping, filtering, draft copy, automatic art, hidden legacy fields/consumables preservation and independent save passed.');

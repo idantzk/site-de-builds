@@ -1,0 +1,66 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node scripts/build-vercel.mjs",
+  "outputDirectory": "site",
+  "functions": {
+    "api/index.mjs": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api?__route=/api/:path*"
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "/api?__route=/media/:path*"
+    },
+    {
+      "source": "/class-cutouts/:path*",
+      "destination": "/api?__route=/class-cutouts/:path*"
+    },
+    {
+      "source": "/class-assets/:path*",
+      "destination": "/api?__route=/class-assets/:path*"
+    },
+    {
+      "source": "/admin",
+      "destination": "/api?__route=/admin.html"
+    },
+    {
+      "source": "/admin.html",
+      "destination": "/api?__route=/admin.html"
+    },
+    {
+      "source": "/recover.html",
+      "destination": "/api?__route=/recover.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/downloads/aqw-wiki-dantzk-1.1.0.zip",
+      "headers": [{"key":"Content-Disposition","value":"attachment; filename=\"AQW-WIKI-DANTZK-1.1.0.zip\""}]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/downloads/aqw-wiki-dantzk.zip",
+      "headers": [
+        {"key":"Cache-Control","value":"public, max-age=0, must-revalidate"},
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"AQW-WIKI-DANTZK.zip\""
+        }
+      ]
+    }
+  ]
+}

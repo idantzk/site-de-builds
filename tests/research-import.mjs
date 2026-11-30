@@ -1,0 +1,26 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+const source=fs.readFileSync('worker/index.js','utf8');
+const {mergeResearch,default:worker}=await import('data:text/javascript;base64,'+Buffer.from(source+'\nexport {mergeResearch};').toString('base64'));
+const manifest=JSON.parse(fs.readFileSync('worker/researched-builds.json','utf8'));
+const ultras=[...new Set(manifest.builds.map(b=>b.ultraId))].map(id=>({id}));
+const custom={...manifest.builds[0],id:'custom',combo:'Preserve my edits',image:'/media/custom'};
+const original={builds:[custom],ultras,admins:['owner'],appliedContentUpdates:['old']};
+const merged=mergeResearch(original);
+assert.deepEqual(merged.builds[0],custom);
+assert.equal(merged.builds.length,29);
+assert.equal(original.builds.length,1);
+assert.equal(mergeResearch(merged),merged);
+assert.deepEqual(merged.admins,original.admins);
+assert.equal(mergeResearch({...original,ultras:[]}).builds.length,1);
+assert.equal(new Set(manifest.builds.map(b=>b.id)).size,29);
+for(const b of manifest.builds){assert(['DPS','SUP','TAUNTER'].includes(b.role));assert(b.combo.includes('https://'));assert(ultras.some(u=>u.id===b.ultraId));}
+const db=new DatabaseSync(':memory:');db.exec('CREATE TABLE site_catalog(id TEXT PRIMARY KEY,value TEXT,version INTEGER)');
+const preserved={id:'0f8e9baf-f5e2-446c-93f2-5276c869dba2',name:'Verus Doomknight',ultraId:'ultra-speaker',role:'DPS',combo:'manual',image:'my-image',consumables:[]};
+db.prepare('INSERT INTO site_catalog VALUES (?,?,?)').run('catalog',JSON.stringify({...original,builds:[preserved]}),22);
+const DB={prepare(sql){let args=[];return{bind(...a){args=a;return this},async first(){return db.prepare(sql).get(...args)},async run(){return{meta:{changes:Number(db.prepare(sql).run(...args).changes)}}}}}};
+const request=()=>new Request('https://site.test/api/builds');
+const first=await (await worker.fetch(request(),{DB})).json();assert.equal(first.builds.length,30);assert.deepEqual(first.builds[0],preserved);
+const second=await (await worker.fetch(request(),{DB})).json();assert.equal(second.version,first.version);assert.deepEqual(second.builds,first.builds);
+console.log('Research import: preservation, deduplication, idempotence, valid roles and SQLite persistence passed.');

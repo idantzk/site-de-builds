@@ -1,0 +1,4206 @@
+{
+  "revision": "pilot-five-classes-20261125-v1",
+  "classes": [
+    "legion-revenant-class",
+    "lord-of-order-quest",
+    "archpaladin-0-ac",
+    "verus-doomknight-class",
+    "chaos-avenger"
+  ],
+  "method": "Papéis documentados; presets básicos/editoriais são diferenciados de conjuntos observados. Não são benchmarks.",
+  "excludedBosses": [
+    "Flibbitiestgibbet",
+    "Nightbane",
+    "God of the Depths"
+  ],
+  "builds": [
+    {
+      "id": "pilot-five-20261125-speaker-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Wizard",
+      "cape": "Lament",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Lament"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEstratégia de três taunters: LR, AP e LoO coordenam o gráfico; VDK fica no DPS. Siga as chamadas de zonas, Truth e Listen; não transforme Scroll em spam livre.\n\nNa estratégia de três taunters, controlar Decay na zona e taunts combinados de Truth/Listen. Ordem de zonas: DPS, LR, AP, LoO.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/ultraspeaker",
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultraspeaker",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            4,
+            5,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 3 → 4 → 5. Reserve a 2 para aplicar Decay na zona vermelha indicada pelo grupo; não a inclua no spam.",
+          "repeat": true
+        },
+        {
+          "title": "Decay / zona vermelha",
+          "steps": [
+            2
+          ],
+          "notes": "Use a 2 na janela indicada para Decay; depois retorne ao Combo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Siga sua posição na tabela de Truth/Listen combinada pela party.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-speaker-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Commandment com 2. Coordene 3 e 4; 5 rompe Righteous Seal, portanto não cancele a proteção prematuramente.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEstratégia de três taunters: LR, AP e LoO coordenam o gráfico; VDK fica no DPS. Siga as chamadas de zonas, Truth e Listen; não transforme Scroll em spam livre.\n\nReceber Truth alternados depois das zonas; coordenar Seal e curas.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/ultraspeaker",
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultraspeaker",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use 3 para recuperar a party quando necessário, inclusive entre os passos do Combo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Siga sua posição na tabela de Truth/Listen combinada pela party.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-speaker-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEstratégia de três taunters: LR, AP e LoO coordenam o gráfico; VDK fica no DPS. Siga as chamadas de zonas, Truth e Listen; não transforme Scroll em spam livre.\n\nAssumir Listen designados sem perder buffs; sair da zona antes do stun.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/ultraspeaker",
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultraspeaker",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Siga sua posição na tabela de Truth/Listen combinada pela party.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-speaker-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "ultra-speaker",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. O elmo reduz END: confira a vida mínima da estratégia; Forge é a alternativa defensiva. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Doom com 234; com 10 acúmulos, use 5 e priorize 2. Ajuste 3 à sobrevivência.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEstratégia de três taunters: LR, AP e LoO coordenam o gráfico; VDK fica no DPS. Siga as chamadas de zonas, Truth e Listen; não transforme Scroll em spam livre.\n\nDPS livre na composição com LR/AP/LoO assumindo os taunts.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        3,
+        4
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultraspeaker",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Repita o ciclo respeitando as recargas e os estados: use 5 com 10 Doom para ativar Unleashed Doom. Durante Unleashed Doom, 5 concede Gathered Darkness; o próximo 2 favorece o dano crítico e o próximo 4 aumenta o dano. Não pressione 5 antes da condição só para seguir as setas.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-darkon-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEscolha previamente o segundo taunter e coordene as curas. Evite concentrar Elegy repetidamente na mesma pessoa. A execução com AP é uma alternativa, não uma troca livre de healer.\n\nAlternar Elegy com segundo taunter; nunca receber três consecutivas.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultradarkon",
+        "https://www.youtube.com/watch?v=bM9cfnevy04",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-darkon-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEscolha previamente o segundo taunter e coordene as curas. Evite concentrar Elegy repetidamente na mesma pessoa. A execução com AP é uma alternativa, não uma troca livre de healer.\n\nCoordenar cura entre autos e Elegy; evitar cura simultânea com AP na fase2.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultradarkon",
+        "https://www.youtube.com/watch?v=bM9cfnevy04",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Alterne a cura com o outro curador após o dano da mecânica. Não gaste a 3 simultaneamente com a cura do parceiro.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-darkon-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Praxis",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Lament",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        },
+        "endgame": {
+          "weapon": "Praxis",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lament"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Commandment com 2. Coordene 3 e 4; 5 rompe Righteous Seal, portanto não cancele a proteção prematuramente.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nEscolha previamente o segundo taunter e coordene as curas. Evite concentrar Elegy repetidamente na mesma pessoa. A execução com AP é uma alternativa, não uma troca livre de healer.\n\nGuia fornece variante healer AP e padrão alternado de curas com LoO.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultradarkon",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Alterne a 3 com o curador parceiro após o dano do chefe; evite gastar as duas curas juntas.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-gram-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Mana Vamp",
+      "armor": "Wizard",
+      "helm": "Wizard",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos. A progressão básica não valida sobrevivência no reflexo dos cristais.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Mantenha o efeito de arma indicado e Penitence: não troque por um proc de dano extra só porque é mais raro. LR não aplica Decay nos cristais."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Nos cristais, mantenha buffs e proteção; NÃO use 2. O taunt depende da fase, não da sequência visual.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nFase dos cristais: sincronize as mortes e os turnos de taunt. Na fase seguinte, cumpra a ordem combinada. LR não usa 2 nos cristais; priorize sobrevivência.\n\nP1 alternar cristal esquerdo com SC; evitar2. P2 participar rotação de taunt.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        4,
+        3,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/ultragramiel",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            4,
+            5,
+            3,
+            4,
+            5
+          ],
+          "notes": "Fase 1: repita 3 → 4 → 5 e NÃO use a 2 nos cristais: Decay aumenta o dano do chefe. Controle os ataques por causa do reflexo. O protocolo de Vendetta da fase 2 tem prioridade.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-gram-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos. A progressão básica não valida sobrevivência no reflexo dos cristais.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Mantenha o efeito de arma indicado e Penitence: não troque por um proc de dano extra só porque é mais raro. LR não aplica Decay nos cristais."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nFase dos cristais: sincronize as mortes e os turnos de taunt. Na fase seguinte, cumpra a ordem combinada. LR não usa 2 nos cristais; priorize sobrevivência.\n\nP1 alternar cristal direito com Shaman; P2 rotação DPS→LoO→SC→LR.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/ultragramiel",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-grim-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Healer",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Healer",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        },
+        {
+          "type": "potion",
+          "name": "Vigil"
+        }
+      ],
+      "gear": "",
+      "combo": "A skill 5 fica bloqueada nesta variante. Mantenha buffs/proteção e use 2 na janela de Decay.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: taunts LR/VDK; LR bloqueia 5 e VDK bloqueia 4. Suspender cura na inversão, recuperar após queda de HP e preparar Vigil para Kathool. Consulte o guia completo por marcos.\n\nAlternar taunts com VDK; aos15M manter Decay.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            4,
+            2,
+            3,
+            4,
+            2
+          ],
+          "notes": "Skill 5 bloqueada nesta estratégia. Use 3 e 4 nas recargas; 2 para Decay. Na fase de Dage, reserve 2 para a chamada da party. Pare curas e ataques quando a mecânica exigir.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-grim-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "DPS"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        },
+        {
+          "type": "potion",
+          "name": "Vigil"
+        }
+      ],
+      "gear": "",
+      "combo": "A skill 4 fica bloqueada nesta variante. Use 2/3 e 5 respeitando inversão de cura e as fases.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: taunts LR/VDK; LR bloqueia 5 e VDK bloqueia 4. Suspender cura na inversão, recuperar após queda de HP e preparar Vigil para Kathool. Consulte o guia completo por marcos.\n\nCompartilhar taunts com LR; gerir inversão45M e transição30M.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        3,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            2,
+            3,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            2,
+            3,
+            5,
+            2,
+            3,
+            2,
+            3
+          ],
+          "notes": "Skill 4 bloqueada nesta estratégia. Repita 2 e 3, usando 5 com 10 Doom e durante Unleashed Doom. A contagem de Doom decide o momento da 5. Na inversão de cura, suspenda a 3 se ela ativar HoT; siga o controle de dano da party.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-grim-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party. Variante de sete jogadores; respeite bloqueios, inversão de cura e Vigil. Não use esta etapa como execução solo ou de equipe incompleta."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        },
+        {
+          "type": "potion",
+          "name": "Vigil"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: taunts LR/VDK; LR bloqueia 5 e VDK bloqueia 4. Suspender cura na inversão, recuperar após queda de HP e preparar Vigil para Kathool. Consulte o guia completo por marcos.\n\nCura após queda de HP; Quix coordenado na fase Kathool.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-dage-cav",
+      "name": "Chaos Avenger",
+      "classId": "chaos-avenger",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "TAUNTER",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Dauntless",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "early": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "mid": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. O elmo reduz END: confira a vida mínima da estratégia; Forge é a alternativa defensiva. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva. Dauntless só protege o próprio HoT enquanto Cannot Heal estiver ativo: mantenha o proc da 2. AP/LoO continuam sem curar a equipe sob Decay."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Use 5 e 2. Flux (3) e Scroll seguem o plano de foco; sem Cannot Heal ativo, não use 4 sob Noxious Decay.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNoxious Decay: não use AP3 nem LoO3. Sem Cannot Heal ativo, evite CAv4 e o HoT de VDK3 durante Unleashed Doom. Entre na placa iluminada. Dauntless pessoal não protege aliados.\n\nAlternar Flux (3) e Scroll of Enrage para manter o foco; a execução exata depende de haste e da composição. Não importar uma sequência de DPS sem os avisos de taunt.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        5,
+        2
+      ],
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1tfed2l/ultra_4man_guide_p1_ultradage/",
+        "https://www.youtube.com/watch?v=xUgzGucGXIY",
+        "https://aqwwiki.wikidot.com/dage-the-dark-lord",
+        "https://nandixer.github.io/dage/",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/chaos-avenger"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            5,
+            2,
+            2,
+            5,
+            2
+          ],
+          "notes": "Ciclo seguro sob Noxious Decay: use 2 para roubo de vida e renove 5. Reserve 3 para o taunt combinado. NÃO use 4 enquanto puder receber cura: ela aplica HoT.",
+          "repeat": true
+        },
+        {
+          "title": "Dauntless ativo",
+          "steps": [
+            2,
+            4,
+            2,
+            5,
+            2
+          ],
+          "notes": "Inclua 4 SOMENTE com Cannot Heal ativo no próprio personagem. Confirme o proc de Dauntless pela 2; se o efeito cair, retorne ao Combo sem 4.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            3,
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-dage-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Dauntless",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "early": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "mid": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. O elmo reduz END: confira a vida mínima da estratégia; Forge é a alternativa defensiva. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva. Dauntless só protege o próprio HoT enquanto Cannot Heal estiver ativo: mantenha o proc da 2. AP/LoO continuam sem curar a equipe sob Decay."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha os debuffs de 2/4 e use 5 para Decay na janela dos magos. Sem Cannot Heal, não use 3 quando Unleashed Doom gerar HoT.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNoxious Decay: não use AP3 nem LoO3. Sem Cannot Heal ativo, evite CAv4 e o HoT de VDK3 durante Unleashed Doom. Entre na placa iluminada. Dauntless pessoal não protege aliados.\n\nA sequência 5-234 observada pertence ao protocolo Dauntless com Cannot Heal ativo. Sem Dauntless, Life Carve (3) fica proibida enquanto Unleashed Doom e Noxious Decay se sobrepõem, pois aplica HoT 5s. Aplicar 5 na canalização dos magos; Decay de VDK dura só 3s.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1tfed2l/ultra_4man_guide_p1_ultradage/",
+        "https://www.youtube.com/watch?v=xUgzGucGXIY",
+        "https://aqwwiki.wikidot.com/dage-the-dark-lord",
+        "https://nandixer.github.io/dage/",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4,
+            2
+          ],
+          "notes": "Ciclo conservador sem a skill 3: ela pode ativar HoT em Unleashed Doom sob Noxious Decay. Use 5 somente com 10 Doom ou na janela de Unleashed Doom. A 4 aqui é a skill de VDK, não a cura de CAv.",
+          "repeat": true
+        },
+        {
+          "title": "Dauntless ativo",
+          "steps": [
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Alternativa SOMENTE enquanto Cannot Heal estiver ativo no seu personagem: confirme o proc de Dauntless pela 2 antes de usar a 3. Equipa-la não basta. Se o efeito cair, volte ao Combo sem 3.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-dage-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Health Vamp",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "early": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "mid": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party. Dauntless só protege o próprio HoT enquanto Cannot Heal estiver ativo: mantenha o proc da 2. AP/LoO continuam sem curar a equipe sob Decay."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2/4; coordene 5 e omita 3 sob Noxious Decay.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNoxious Decay: não use AP3 nem LoO3. Sem Cannot Heal ativo, evite CAv4 e o HoT de VDK3 durante Unleashed Doom. Entre na placa iluminada. Dauntless pessoal não protege aliados.\n\nManter buffs; omitir 3 sob Noxious Decay. Não derrubar o buff de haste durante o loop do taunter.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://nandixer.github.io/dage/",
+        "https://www.reddit.com/r/AQW/comments/1tfed2l/ultra_4man_guide_p1_ultradage/",
+        "https://aqwwiki.wikidot.com/dage-the-dark-lord",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Mantenha 2 e 4, usando 5 na janela de proteção combinada. NÃO use 3 sob Noxious Decay: a cura pode matar aliados, mesmo se você estiver usando Dauntless.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-dage-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Dauntless",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "early": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "mid": "Health Vamp é a exceção obrigatória à base comum. Não use AP3/LoO3 nem CAv4 sob Decay; na VDK, suspenda 3 se Unleashed Doom aplicar HoT. Referência de equipamento, sem execução básica certificada.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Dauntless só protege o próprio HoT enquanto Cannot Heal estiver ativo: mantenha o proc da 2. AP/LoO continuam sem curar a equipe sob Decay."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Use 2 e coordene 4; nunca 3 durante Noxious Decay. Use 5 somente depois da proteção de Seal.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNoxious Decay: não use AP3 nem LoO3. Sem Cannot Heal ativo, evite CAv4 e o HoT de VDK3 durante Unleashed Doom. Entre na placa iluminada. Dauntless pessoal não protege aliados.\n\nAplicar debuffs defensivos; omitir 3 sob Noxious Decay. Health Vamp ou Dauntless para sustento.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://nandixer.github.io/dage/",
+        "https://www.reddit.com/r/AQW/comments/1tfed2l/ultra_4man_guide_p1_ultradage/",
+        "https://aqwwiki.wikidot.com/dage-the-dark-lord",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas. NÃO use 3 sob Noxious Decay, mesmo com Dauntless: os aliados continuam sujeitos à inversão de cura.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drakath-cav",
+      "name": "Chaos Avenger",
+      "classId": "chaos-avenger",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "DPS"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha defesa, buffs e roubo de vida. A skill 3 também provoca o alvo: reserve-a para o papel combinado.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nDefina um taunter: CAv na composição CAv/LR/AP/LoO; LoO na variante VDK/LR/AP/LoO. Provoque antes de 18/16/14/12/8/6/4 milhões de HP. Aos 10M muda a fase; aos 2M, finalize na janela de 20 segundos.\n\nNeste esquema CAv provoca os limiares de HP; não manter Flux indiscriminadamente como se isso substituísse observar os nukes.\n\nComposição documentada: CAv/LR/AP/LoO\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        5,
+        2
+      ],
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1fzhj1h/your_favorite_4_player_class_comp_ultras/",
+        "https://aqwwiki.wikidot.com/champion-drakath-monster",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/chaos-avenger"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            4,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            5,
+            2,
+            4,
+            2
+          ],
+          "notes": "Repita o ciclo conforme as recargas, mantendo 5 e a proteção de 4; use 2 para roubo de vida. Reserve 3 (Focus) para a chamada de taunt da etapa própria.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            3,
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Prepare-se antes dos marcos de HP da explosão: 18/16/14/12/8/6/4 milhões. O marco de 10 milhões muda a fase; em 2 milhões começa a finalização.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drakath-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nDefina um taunter: CAv na composição CAv/LR/AP/LoO; LoO na variante VDK/LR/AP/LoO. Provoque antes de 18/16/14/12/8/6/4 milhões de HP. Aos 10M muda a fase; aos 2M, finalize na janela de 20 segundos.\n\nComposição documentada: CAv/LR/AP/LoO\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1fzhj1h/your_favorite_4_player_class_comp_ultras/",
+        "https://aqwwiki.wikidot.com/champion-drakath-monster",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drakath-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        },
+        "endgame": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Commandment com 2. Coordene 3 e 4; 5 rompe Righteous Seal, portanto não cancele a proteção prematuramente.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nDefina um taunter: CAv na composição CAv/LR/AP/LoO; LoO na variante VDK/LR/AP/LoO. Provoque antes de 18/16/14/12/8/6/4 milhões de HP. Aos 10M muda a fase; aos 2M, finalize na janela de 20 segundos.\n\nConservar cura para recuperar o grupo após dano; manter debuffs.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://www.reddit.com/r/AQW/comments/1fzhj1h/your_favorite_4_player_class_comp_ultras/",
+        "https://aqwwiki.wikidot.com/champion-drakath-monster",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use 3 para recuperar a party quando necessário, inclusive entre os passos do Combo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drakath-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "SUP",
+      "secondaryRoles": [
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nDefina um taunter: CAv na composição CAv/LR/AP/LoO; LoO na variante VDK/LR/AP/LoO. Provoque antes de 18/16/14/12/8/6/4 milhões de HP. Aos 10M muda a fase; aos 2M, finalize na janela de 20 segundos.\n\nScroll of Enrage antes dos limiares de HP. Este papel é específico da composição, não da classe em geral.\n\nComposição documentada: CAv/LR/AP/LoO | VDK/LR/AP/LoO or standard DPS/SC/AP/LoO\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1fzhj1h/your_favorite_4_player_class_comp_ultras/",
+        "https://aqwwiki.wikidot.com/champion-drakath-monster",
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://www.youtube.com/watch?v=dA7fvMd0jsw",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Prepare-se antes dos marcos de HP da explosão: 18/16/14/12/8/6/4 milhões. O marco de 10 milhões muda a fase; em 2 milhões começa a finalização.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drakath-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Doom com 234; com 10 acúmulos, use 5 e priorize 2. Ajuste 3 à sobrevivência.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nDefina um taunter: CAv na composição CAv/LR/AP/LoO; LoO na variante VDK/LR/AP/LoO. Provoque antes de 18/16/14/12/8/6/4 milhões de HP. Aos 10M muda a fase; aos 2M, finalize na janela de 20 segundos.\n\nComposição documentada: VDK/LR/AP/LoO; LoO uses Enrage in this execution\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        3,
+        4
+      ],
+      "researchSources": [
+        "https://www.youtube.com/watch?v=dA7fvMd0jsw",
+        "https://aqwwiki.wikidot.com/champion-drakath-monster",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Repita o ciclo respeitando as recargas e os estados: use 5 com 10 Doom para ativar Unleashed Doom. Durante Unleashed Doom, 5 concede Gathered Darkness; o próximo 2 favorece o dano crítico e o próximo 4 aumenta o dano. Não pressione 5 antes da condição só para seguir as setas.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drago-cav",
+      "name": "Chaos Avenger",
+      "classId": "chaos-avenger",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "DPS"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha defesa, buffs e roubo de vida. A skill 3 também provoca o alvo: reserve-a para o papel combinado.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNo esquema CAv/LR/AP/LoO, CAv controla o foco; AP com Scroll é uma alternativa ao taunter. Priorize Algie, Dene e Drago. Há ataques que ignoram foco.\n\nResponsável pelo foco dos guardas no esquema padrão.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        5,
+        2
+      ],
+      "researchSources": [
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://aqwwiki.wikidot.com/bowmaster-algie",
+        "https://aqwwiki.wikidot.com/executioner-dene",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/chaos-avenger"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            4,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            5,
+            2,
+            4,
+            2
+          ],
+          "notes": "Repita o ciclo conforme as recargas, mantendo 5 e a proteção de 4; use 2 para roubo de vida. Reserve 3 (Focus) para a chamada de taunt da etapa própria.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            3,
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drago-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNo esquema CAv/LR/AP/LoO, CAv controla o foco; AP com Scroll é uma alternativa ao taunter. Priorize Algie, Dene e Drago. Há ataques que ignoram foco.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://aqwwiki.wikidot.com/bowmaster-algie",
+        "https://aqwwiki.wikidot.com/executioner-dene",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drago-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNo esquema CAv/LR/AP/LoO, CAv controla o foco; AP com Scroll é uma alternativa ao taunter. Priorize Algie, Dene e Drago. Há ataques que ignoram foco.\n\nFicar em Dene e aplicar Quixotic antes da morte de Algie.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://aqwwiki.wikidot.com/bowmaster-algie",
+        "https://aqwwiki.wikidot.com/executioner-dene",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-drago-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "secondaryRoles": [
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Commandment com 2. Coordene 3 e 4; 5 rompe Righteous Seal, portanto não cancele a proteção prematuramente.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNo esquema CAv/LR/AP/LoO, CAv controla o foco; AP com Scroll é uma alternativa ao taunter. Priorize Algie, Dene e Drago. Há ataques que ignoram foco.\n\nCoordenar cura após dano.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://sites.google.com/view/aqwg-net/ultra-bosses",
+        "https://aqwwiki.wikidot.com/bowmaster-algie",
+        "https://aqwwiki.wikidot.com/executioner-dene",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use 3 para recuperar a party quando necessário, inclusive entre os passos do Combo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-astral-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Pneuma",
+      "cape": "Lament",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Pneuma",
+          "cape": "Lament"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party. O elmo reduz END: confira a vida mínima da estratégia; Forge é a alternativa defensiva."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: LR e VDK dividem taunts; LoO coordena cura após Behold. Saia da área iluminada no Black Hole. Não confunda com a placa protetora do Dage.\n\nT1 na dupla LR/VDK; Scroll of Enrage. Guia não fornece marcas em segundos: não inventá-las.\n\nComposição documentada: LH/LoO/LR/VDK/CSS/CSS/AF; requer classes fora do piloto e sete jogadores\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-dailies/astralshrine",
+        "https://aqwwiki.wikidot.com/astral-empyrean",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-astral-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "TAUNTER",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. O elmo reduz END: confira a vida mínima da estratégia; Forge é a alternativa defensiva."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Doom com 234; com 10 acúmulos, use 5 e priorize 2. Ajuste 3 à sobrevivência.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: LR e VDK dividem taunts; LoO coordena cura após Behold. Saia da área iluminada no Black Hole. Não confunda com a placa protetora do Dage.\n\nT2; VDK abre a luta com taunt, alterna com LR usando Scroll of Enrage.\n\nComposição documentada: LH/LoO/LR/VDK/CSS/CSS/AF; requer classes fora do piloto e sete jogadores\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        3,
+        4
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-dailies/astralshrine",
+        "https://aqwwiki.wikidot.com/astral-empyrean",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Repita o ciclo respeitando as recargas e os estados: use 5 com 10 Doom para ativar Unleashed Doom. Durante Unleashed Doom, 5 concede Gathered Darkness; o próximo 2 favorece o dano crítico e o próximo 4 aumenta o dano. Não pressione 5 antes da condição só para seguir as setas.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-astral-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição de sete: LR e VDK dividem taunts; LoO coordena cura após Behold. Saia da área iluminada no Black Hole. Não confunda com a placa protetora do Dage.\n\nCurar imediatamente após Behold atingir o grupo.\n\nComposição documentada: LH/LoO/LR/VDK/CSS/CSS/AF; requer classes fora do piloto e sete jogadores\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-dailies/astralshrine",
+        "https://aqwwiki.wikidot.com/astral-empyrean",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-nulgath-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição LR/AP/LoO/CAv: LR e AP alternam contratos; CAv elimina a Blade e LoO sustenta o grupo. Não provoque Nulgath acidentalmente com Flux ao trocar de alvo.\n\nAlternar contratos com AP; focar Nulgath.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://www.youtube.com/watch?v=tG1idlNbHeo",
+        "https://aqw.app/monsters/ultranulgath",
+        "https://aqwwiki.wikidot.com/nulgath-the-archfiend",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Alterne os contratos com o parceiro e confira o alvo antes de cada uso.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-nulgath-ap",
+      "name": "ArchPaladin",
+      "classId": "archpaladin-0-ac",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Commandment com 2. Coordene 3 e 4; 5 rompe Righteous Seal, portanto não cancele a proteção prematuramente.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição LR/AP/LoO/CAv: LR e AP alternam contratos; CAv elimina a Blade e LoO sustenta o grupo. Não provoque Nulgath acidentalmente com Flux ao trocar de alvo.\n\nAlternar contratos com LR; focar Nulgath e curar equipe.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        4
+      ],
+      "researchSources": [
+        "https://www.youtube.com/watch?v=tG1idlNbHeo",
+        "https://aqw.app/monsters/ultranulgath",
+        "https://aqwwiki.wikidot.com/nulgath-the-archfiend",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/archpaladin-0-ac"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            2,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            5,
+            2,
+            2
+          ],
+          "notes": "Acumule e mantenha Commandment com 2 (até 6 stacks). Renove 4 para proteger a party. A seta 4 → 5 não é imediata: preserve a janela de redução de dano da 4 e só use 5 quando for seguro consumir o selo. Retome 2 e repita conforme as recargas.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use 3 para recuperar a party quando necessário, inclusive entre os passos do Combo.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Alterne os contratos com o parceiro e confira o alvo antes de cada uso.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-nulgath-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição LR/AP/LoO/CAv: LR e AP alternam contratos; CAv elimina a Blade e LoO sustenta o grupo. Não provoque Nulgath acidentalmente com Flux ao trocar de alvo.\n\nFocar Nulgath, manter buffs e cura.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://www.youtube.com/watch?v=tG1idlNbHeo",
+        "https://aqw.app/monsters/ultranulgath",
+        "https://aqwwiki.wikidot.com/nulgath-the-archfiend",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-nulgath-cav",
+      "name": "Chaos Avenger",
+      "classId": "chaos-avenger",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Vainglory reduz a cura recebida; Penitence é a alternativa defensiva."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha defesa, buffs e roubo de vida. A skill 3 também provoca o alvo: reserve-a para o papel combinado.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nComposição LR/AP/LoO/CAv: LR e AP alternam contratos; CAv elimina a Blade e LoO sustenta o grupo. Não provoque Nulgath acidentalmente com Flux ao trocar de alvo.\n\nFocar Overfiend Blade e eliminá-la antes do carregamento letal.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        4,
+        5,
+        2
+      ],
+      "researchSources": [
+        "https://www.youtube.com/watch?v=tG1idlNbHeo",
+        "https://aqw.app/monsters/ultranulgath",
+        "https://aqwwiki.wikidot.com/nulgath-the-archfiend",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/chaos-avenger"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            4,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            4,
+            5,
+            2,
+            3
+          ],
+          "notes": "Ciclo de DPS na lâmina: mantenha esse alvo selecionado. A 3 aplica Focus; não a use por engano no Nulgath e não atrapalhe a dupla responsável pelos contratos.",
+          "repeat": true
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-xyfrag-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "c3a2ea77-157d-41dc-9a4b-b1d6e40e1518",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nTaunte Consume na chamada BLEECH. Não use Scroll fora da sua janela. LR é a opção indicada; VDK é alternativa documentada.\n\nTauntar Consume ao anúncio BLEECH para impedir Decay/Consumed em toda a sala.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/voidxyfrag",
+        "https://solarisaqw.lol/guides/ultra-dailies/originul",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Faça Consume na chamada BLEECH.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-xyfrag-vdk",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "c3a2ea77-157d-41dc-9a4b-b1d6e40e1518",
+      "role": "TAUNTER",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Acumule Doom com 234; com 10 acúmulos, use 5 e priorize 2. Ajuste 3 à sobrevivência.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nTaunte Consume na chamada BLEECH. Não use Scroll fora da sua janela. LR é a opção indicada; VDK é alternativa documentada.\n\nTauntar Consume ao anúncio BLEECH para impedir Decay/Consumed em toda a sala.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        2,
+        3,
+        4
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/voidxyfrag",
+        "https://solarisaqw.lol/guides/ultra-dailies/originul",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Repita o ciclo respeitando as recargas e os estados: use 5 com 10 Doom para ativar Unleashed Doom. Durante Unleashed Doom, 5 concede Gathered Darkness; o próximo 2 favorece o dano crítico e o próximo 4 aumenta o dano. Não pressione 5 antes da condição só para seguir as setas.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Faça Consume na chamada BLEECH.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-sarah-lr",
+      "name": "Legion Revenant",
+      "classId": "legion-revenant-class",
+      "ultraId": "7f5562bd-69a7-4d6b-a7a1-9b0080600a5d",
+      "role": "TAUNTER",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Arcana’s Concerto",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "gear": "",
+      "combo": "Priorize 4 para os buffs, 3 para proteção e 2 para Decay quando exigido. Use 5 nas janelas permitidas.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNúcleo do guia: LR/LoO/StoneCrusher/Dragon of Time. LR assume Meow; reconheça Silence para não depender de uma skill indisponível.\n\nTauntar Meow; impede Stat Steal em todos.\n\nScroll of Enrage apenas na chamada atribuída. Quando houver duas funções, combine antes quem vai assumir o taunt.",
+      "skillSequence": [
+        4,
+        3,
+        2,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/voidnerfkitten",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/legion-revenant-class",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Repita 2 → 3 → 4 → 5 conforme as recargas. Mantenha o buff da 4 e a proteção da 3; interrompa a sequência para a mecânica do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Use o taunt apenas na sua chamada e alterne com o parceiro. Esta etapa interrompe o Combo; o símbolo de looping NÃO significa usar scroll sem parar. Guarde para a chamada Meow.",
+          "repeat": false
+        }
+      ]
+    },
+    {
+      "id": "pilot-five-20261125-sarah-loo",
+      "name": "Lord of Order",
+      "classId": "lord-of-order-quest",
+      "ultraId": "7f5562bd-69a7-4d6b-a7a1-9b0080600a5d",
+      "role": "SUP",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "description": "Piloto de cinco classes. Função baseada em composição documentada; as quatro etapas são alternativas de progressão, não uma promessa de dano crescente em qualquer equipe.",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Forge"
+        },
+        "endgame": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Absolution"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de enchants, não uma garantia de entrada neste encontro. A classe, o nível, a vida e a composição continuam sendo requisitos.",
+        "early": "Primeira alternativa com efeito de arma. É uma proposta de progressão; não um tempo de execução testado.",
+        "mid": "Alternativa Forge para este papel. Priorize sobreviver às mecânicas antes de trocar vida por dano.",
+        "endgame": "Configuração avançada deste papel. Equipamento não substitui a composição e a execução; não foi feito benchmark de todas as etapas. Combine Awe Blast e Arcana’s Concerto com a party."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "gear": "",
+      "combo": "Mantenha 2 e 4 ativos. Reserve 3 para a cura necessária; use 5 na janela defensiva combinada.\n\nUse Abertura para iniciar e Combo para o ciclo da luta. As mecânicas do chefe têm prioridade.\n\nNúcleo do guia: LR/LoO/StoneCrusher/Dragon of Time. LR assume Meow; reconheça Silence para não depender de uma skill indisponível.\n\nManter buffs e recuperação no núcleo LR/LoO/SC/DoT.\n\nPrepare tônico e elixir antes de entrar em combate.",
+      "skillSequence": [
+        2,
+        4,
+        5
+      ],
+      "researchSources": [
+        "https://aqw.app/monsters/voidnerfkitten",
+        "https://www.aq.com/Lore/Guides/EnhancementTraits",
+        "https://aqwwiki.wikidot.com/forge-weapon-enhancements",
+        "https://aqwwiki.wikidot.com/lord-of-order-quest",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515"
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            2,
+            4,
+            5,
+            2,
+            4
+          ],
+          "notes": "Ciclo de manutenção: renove 2 e 4 conforme as recargas. Use 5 para a janela de proteção combinada; não tente reaplicá-la enquanto Stability impedir. A skill 3 fica na etapa Cura, para responder ao dano do grupo.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            3
+          ],
+          "notes": "Use a 3 quando a party precisar de cura; depois volte ao ciclo de manutenção. Não espere a sequência terminar para salvar o grupo.",
+          "repeat": false
+        }
+      ]
+    }
+  ],
+  "comboRevision": "pilot-combo-phases-20261125-v1"
+}

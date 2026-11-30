@@ -1,0 +1,25 @@
+Dantzk BUILDS — automatic class art and acquisition maps
+
+Class artwork, map screenshots, and skill icons: Artix Entertainment.
+Wiki information and contributions: AQWorlds Wiki contributors, CC BY-SA 3.0.
+Each class's source, acquisition chain, map source, and original image URL
+are retained in /classes-catalog.json. Attribution: https://aqwwiki.wikidot.com/classes
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Background segmentation runs locally in the browser. Images are not sent
+for inference. Original RGB artwork remains unchanged; only its alpha matte
+is calculated. The runtime/model and finished cutouts are browser-cached.
+
+ONNX Runtime Web 1.22.0 — Microsoft, MIT.
+https://github.com/microsoft/onnxruntime/blob/v1.22.0/LICENSE
+
+IS-Net / DIS — Xuebin Qin et al., Apache-2.0.
+https://github.com/xuebinqin/DIS
+https://github.com/xuebinqin/DIS/blob/main/LICENSE
+ONNX conversion distributed by rembg (Daniel Gatis), MIT.
+https://github.com/danielgatis/rembg
+Quantized conversion by Ko033, revision 5349b617911fd60c619b52f32e2b593517b78df3.
+https://huggingface.co/Ko033/isnet-general-use-onnx
+
+Two manually refined alpha guides supplement the automatic segmentation
+for Chrono ShadowHunter and Chronomancer, while preserving original RGB.

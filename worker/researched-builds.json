@@ -1,0 +1,602 @@
+{
+  "revision": "researched-ultra-builds-20261116",
+  "builds": [
+    {
+      "id": "research-20261116-speaker-legion-revenant-taunter",
+      "name": "Legion Revenant",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Valiance",
+      "armor": "Healer",
+      "helm": "Healer",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Body Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Revitalize Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Função: guia moderno de três taunts. Equipamentos: alternativa defensiva do guia Malgor, com Healer em todos os slots, Valiance e Penitence. Combine essa escolha com o grupo.",
+      "combo": "Variante de três taunts: LR, AP e LoO dividem os taunts; o DPS se concentra no dano. Siga a tabela de truths/listens do grupo. LR usa 2 na zona vermelha. Não misture com a rotação de quatro taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultraspeaker\nEquipamentos gerais quando indicados: class_info.py (AQWHelper).\nAlternativa defensiva de equipamentos: https://nandixer.github.io/malgor/"
+    },
+    {
+      "id": "research-20261116-speaker-archpaladin-taunter",
+      "name": "ArchPaladin",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Valiance",
+      "armor": "Healer",
+      "helm": "Healer",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Body Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Revitalize Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Função: guia moderno de três taunts. Equipamentos: alternativa defensiva do guia Malgor, com Healer em todos os slots, Valiance e Penitence. Combine essa escolha com o grupo.",
+      "combo": "Variante de três taunts: LR, AP e LoO dividem os taunts; o DPS se concentra no dano. Siga a tabela de truths/listens do grupo. LR usa 2 na zona vermelha. Não misture com a rotação de quatro taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultraspeaker\nEquipamentos gerais quando indicados: class_info.py (AQWHelper).\nAlternativa defensiva de equipamentos: https://nandixer.github.io/malgor/"
+    },
+    {
+      "id": "research-20261116-speaker-lord-of-order-taunter",
+      "name": "Lord Of Order",
+      "ultraId": "ultra-speaker",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Valiance",
+      "armor": "Healer",
+      "helm": "Healer",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Body Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Revitalize Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Função: guia moderno de três taunts. Equipamentos: alternativa defensiva do guia Malgor, com Healer em todos os slots, Valiance e Penitence. Combine essa escolha com o grupo.",
+      "combo": "Variante de três taunts: LR, AP e LoO dividem os taunts; o DPS se concentra no dano. Siga a tabela de truths/listens do grupo. LR usa 2 na zona vermelha. Não misture com a rotação de quatro taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultraspeaker\nEquipamentos gerais quando indicados: class_info.py (AQWHelper).\nAlternativa defensiva de equipamentos: https://nandixer.github.io/malgor/"
+    },
+    {
+      "id": "research-20261116-gramiel-shaman-dps",
+      "name": "Shaman",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "DPS",
+      "image": "",
+      "weapon": "Elysium",
+      "armor": "Wizard",
+      "helm": "Wizard",
+      "cape": "Vainglory",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Equilibre a morte dos cristais. Fase 2: taunts DPS → LoO → SC → LR.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultragramiel\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-gramiel-stonecrusher-sup",
+      "name": "StoneCrusher",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Valiance",
+      "armor": "Fighter",
+      "helm": "Anima",
+      "cape": "Absolution",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Might Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Divine Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Cristais da esquerda com LR. Todos participam dos taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultragramiel\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-gramiel-legion-revenant-sup",
+      "name": "Legion Revenant",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Mana Vamp",
+      "armor": "Wizard",
+      "helm": "Wizard",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Cristais da esquerda; evite 2 na fase 1. Também participa dos taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultragramiel\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-gramiel-lord-of-order-sup",
+      "name": "Lord Of Order",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Awe Blast",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Cristais da direita com Shaman. Também participa dos taunts.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultragramiel\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-dage-legion-doomknight-dps",
+      "name": "Legion DoomKnight",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "DPS",
+      "image": "",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [],
+      "description": "Alternativa defensiva: arma adaptada para Dage; demais slots partem do AQWHelper. Coordene Decay, cura e sobrevivência com o grupo.",
+      "combo": "Pise nas placas. Noxious Decay transforma cura em dano: AP/LoO devem evitar a cura do 3 durante esse efeito. LDK mantém Decay com 5 e tem roubo de vida no 3. Health Vamp é alternativa para classes sem roubo de vida.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://nandixer.github.io/dage/\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-dage-chaos-avenger-taunter",
+      "name": "Chaos Avenger",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Health Vamp",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Alternativa defensiva: arma adaptada para Dage; demais slots partem do AQWHelper. Coordene Decay, cura e sobrevivência com o grupo.",
+      "combo": "Pise nas placas. Noxious Decay transforma cura em dano: AP/LoO devem evitar a cura do 3 durante esse efeito. LDK mantém Decay com 5 e tem roubo de vida no 3. Health Vamp é alternativa para classes sem roubo de vida.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://nandixer.github.io/dage/\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-dage-archpaladin-sup",
+      "name": "ArchPaladin",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Health Vamp",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [],
+      "description": "Alternativa defensiva: arma adaptada para Dage; demais slots partem do AQWHelper. Coordene Decay, cura e sobrevivência com o grupo.",
+      "combo": "Pise nas placas. Noxious Decay transforma cura em dano: AP/LoO devem evitar a cura do 3 durante esse efeito. LDK mantém Decay com 5 e tem roubo de vida no 3. Health Vamp é alternativa para classes sem roubo de vida.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://nandixer.github.io/dage/\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-dage-lord-of-order-sup",
+      "name": "Lord Of Order",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Health Vamp",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [],
+      "description": "Alternativa defensiva: arma adaptada para Dage; demais slots partem do AQWHelper. Coordene Decay, cura e sobrevivência com o grupo.",
+      "combo": "Pise nas placas. Noxious Decay transforma cura em dano: AP/LoO devem evitar a cura do 3 durante esse efeito. LDK mantém Decay com 5 e tem roubo de vida no 3. Health Vamp é alternativa para classes sem roubo de vida.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://nandixer.github.io/dage/\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drakath-chaos-avenger-dps",
+      "name": "Chaos Avenger",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "DPS",
+      "image": "",
+      "weapon": "Hero's Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Taunte antes dos marcos de 2 milhões de HP; 10M e 2M são exceções. O ataque automático ignora taunt. Nos últimos 2M, finalize antes da execução.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/championdrakath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drakath-lord-of-order-taunter",
+      "name": "Lord Of Order",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Arcana's Concerto",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Taunte antes dos marcos de 2 milhões de HP; 10M e 2M são exceções. O ataque automático ignora taunt. Nos últimos 2M, finalize antes da execução.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/championdrakath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drakath-archpaladin-sup",
+      "name": "ArchPaladin",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Praxis",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Lament",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Taunte antes dos marcos de 2 milhões de HP; 10M e 2M são exceções. O ataque automático ignora taunt. Nos últimos 2M, finalize antes da execução.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/championdrakath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drakath-stonecrusher-sup",
+      "name": "StoneCrusher",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Hero's Valiance",
+      "armor": "Hybrid",
+      "helm": "Anima",
+      "cape": "Absolution",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Taunte antes dos marcos de 2 milhões de HP; 10M e 2M são exceções. O ataque automático ignora taunt. Nos últimos 2M, finalize antes da execução.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/championdrakath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drago-chaos-avenger-taunter",
+      "name": "Chaos Avenger",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Hero's Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Foque Algie → Dene → Drago. O guarda sobrevivente recebe reforços. Alguns golpes ignoram taunt; há limite de tempo.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultradrago\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drago-legion-revenant-sup",
+      "name": "Legion Revenant",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Mana Vamp (alternativa conservadora; validar com o grupo)",
+      "armor": "Lucky",
+      "helm": "Pneuma",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Foque Algie → Dene → Drago. O guarda sobrevivente recebe reforços. Alguns golpes ignoram taunt; há limite de tempo.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultradrago\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drago-lord-of-order-sup",
+      "name": "Lord Of Order",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Arcana's Concerto",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Foque Algie → Dene → Drago. O guarda sobrevivente recebe reforços. Alguns golpes ignoram taunt; há limite de tempo.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultradrago\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-drago-archpaladin-sup",
+      "name": "ArchPaladin",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Praxis",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Lament",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Foque Algie → Dene → Drago. O guarda sobrevivente recebe reforços. Alguns golpes ignoram taunt; há limite de tempo.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultradrago\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-nulgath-chaos-avenger-taunter",
+      "name": "Chaos Avenger",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Hero's Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "CAv e AP alternam contratos nesta composição. Combine a troca antes de começar. Derrote a lâmina ao preparar o golpe fatal; isso fortalece o chefe.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultranulgath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-nulgath-archpaladin-taunter",
+      "name": "ArchPaladin",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Praxis",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Lament",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "CAv e AP alternam contratos nesta composição. Combine a troca antes de começar. Derrote a lâmina ao preparar o golpe fatal; isso fortalece o chefe.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultranulgath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-nulgath-legion-revenant-sup",
+      "name": "Legion Revenant",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Mana Vamp (alternativa conservadora; validar com o grupo)",
+      "armor": "Lucky",
+      "helm": "Pneuma",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "CAv e AP alternam contratos nesta composição. Combine a troca antes de começar. Derrote a lâmina ao preparar o golpe fatal; isso fortalece o chefe.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultranulgath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-nulgath-lord-of-order-sup",
+      "name": "Lord Of Order",
+      "ultraId": "bf69d38c-3c8b-4869-b11b-dc5d8392c8d7",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Arcana's Concerto",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Absolution",
+      "gear": "",
+      "consumables": [],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "CAv e AP alternam contratos nesta composição. Combine a troca antes de começar. Derrote a lâmina ao preparar o golpe fatal; isso fortalece o chefe.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/ultranulgath\nComposição: https://sites.google.com/view/aqwg-net/ultra-bosses\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-astral-verus-doomknight-taunter",
+      "name": "Verus DoomKnight",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Lament",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Grupo de sete. VDK e LR alternam T1/T2 após a explosão, para receber o ataque seguinte. Saia das áreas letais. O guia confirma essa dupla, mas não especifica uma equipe completa.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/astralshrine\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-astral-legion-revenant-taunter",
+      "name": "Legion Revenant",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Mana Vamp (alternativa conservadora; validar com o grupo)",
+      "armor": "Lucky",
+      "helm": "Pneuma",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Equipamentos: ponto de partida do modo Grupo do AQWHelper; não são uma otimização validada para este encontro. Ajuste com o grupo. Consumíveis não validados: confirme antes de iniciar; a lista vazia não significa que sejam dispensáveis.",
+      "combo": "Grupo de sete. VDK e LR alternam T1/T2 após a explosão, para receber o ataque seguinte. Saia das áreas letais. O guia confirma essa dupla, mas não especifica uma equipe completa.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://aqw.app/monsters/astralshrine\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-grim-chrono-shadowslayer-dps",
+      "name": "Chrono ShadowSlayer",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "DPS",
+      "image": "",
+      "weapon": "Arcana’s Concerto / Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence / Vainglory",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Unstable Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Unstable Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Variante principal do guia. Aguarde a explosão inicial; arma AC exige boa latência, Valiance é alternativa.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-grim-archfiend-sup",
+      "name": "ArchFiend",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "SUP",
+      "image": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Vigil"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Variante principal do guia; pré-bloqueie o enhancement da arma.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-grim-verus-doomknight-taunter",
+      "name": "Verus DoomKnight",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Variante principal: bloqueie 4; alterne taunts com LR.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    },
+    {
+      "id": "research-20261116-grim-legion-revenant-taunter",
+      "name": "Legion Revenant",
+      "ultraId": "21746d0b-4a50-4857-b3da-03020ec2665a",
+      "role": "TAUNTER",
+      "image": "",
+      "weapon": "Arcana’s Concerto",
+      "armor": "Wizard",
+      "helm": "Healer / Hearty",
+      "cape": "Penitence",
+      "gear": "",
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "description": "Configuração do guia citado.",
+      "combo": "Variante principal: bloqueie 5; alterne taunts com VDK. Não misture com a tabela alternativa do guia.\n\nFunção principal nesta composição; a classe pode cumprir outras funções em estratégias diferentes. Timings do chefe têm prioridade sobre uma rotação genérica.\n\nFonte do encontro: https://solarisaqw.lol/guides/ultra-weeklies/grimchallenge\nEquipamentos gerais quando indicados: class_info.py (AQWHelper)."
+    }
+  ]
+}

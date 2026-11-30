@@ -1,0 +1,7 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const classes=JSON.parse(fs.readFileSync('public/classes-catalog.json')).classes;
+const source='const CLASS_DATA='+JSON.stringify({classes})+';\n'+fs.readFileSync('worker/index.js','utf8')+'\nexport {automaticClassArt};';
+const {automaticClassArt}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const input={version:20,ultras:[{id:'speaker',image:'/media/ultra'}],admins:['owner'],appliedContentUpdates:['earlier'],builds:[{id:'one',name:'Legion Revenant T2',image:'/media/old',combo:'Keep my combo',description:'Keep text',gear:'Keep legacy',consumables:[{type:'scroll',name:'Scroll of Enrage'}]},{id:'two',name:'Name not in catalogue',image:'/media/old2'}]};
+const output=automaticClassArt(input);assert.equal(output.builds.length,2);assert.equal(output.builds[0].classId,'legion-revenant-class');assert.equal(output.builds[0].image,'');assert.equal(output.builds[1].image,'');assert.equal(output.builds[0].combo,input.builds[0].combo);assert.equal(output.builds[0].description,input.builds[0].description);assert.equal(output.builds[0].gear,input.builds[0].gear);assert.deepEqual(output.builds[0].consumables,input.builds[0].consumables);assert.deepEqual(output.ultras,input.ultras);assert.deepEqual(output.admins,input.admins);assert.equal(input.builds[0].image,'/media/old');assert.equal(automaticClassArt(output),output);
+console.log('Automatic art migration: removes build uploads, resolves old class names, preserves content/Ultra images and runs once.');

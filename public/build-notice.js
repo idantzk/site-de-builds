@@ -1,0 +1,3 @@
+window.BuildNotice={markup:()=>`<aside class="build-party-notice" aria-label="Atenção aos enhancements da party"><strong>ATENÇÃO — COMBINE OS ENHANCEMENTS COM A PARTY</strong><p>Se estiver de <b>ArchPaladin</b>, <b>Lord of Order</b> ou <b>Legion Revenant</b>, pergunte à sua party se alguém já está usando <b>Arcana’s Concerto</b> ou <b>Awe Blast</b>. Organizem o grupo para manter apenas <b>um usuário de cada enhancement</b>, evitando repetições e aproveitando melhor os efeitos durante o combate.</p></aside>`};
+const noticePreview=document.querySelector('#build-notice-preview');
+if(noticePreview)noticePreview.innerHTML='<small class="build-notice-hint">Aviso fixo: aparece automaticamente em todas as builds.</small>'+BuildNotice.markup();

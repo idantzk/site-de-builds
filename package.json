@@ -1,0 +1,18 @@
+{
+  "name": "dantzk-builds",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build-vercel.mjs",
+    "test": "node --test tests/vercel-migration.mjs",
+    "migrate": "node scripts/import-migration.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "@vercel/blob": "2.9.0"
+  }
+}

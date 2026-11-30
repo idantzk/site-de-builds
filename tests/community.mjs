@@ -1,0 +1,38 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {DatabaseSync} from 'node:sqlite';
+const db=new DatabaseSync(':memory:');for(const file of ['0000_site_catalog.sql','0001_admin_login.sql','0002_community_builds.sql'])db.exec(fs.readFileSync('drizzle/'+file,'utf8'));
+const DB={prepare(sql){let args=[];return{bind(...values){args=values;return this},async first(){return db.prepare(sql).get(...args)||null},async all(){return{results:db.prepare(sql).all(...args)}},async run(){return{meta:{changes:Number(db.prepare(sql).run(...args).changes)}}}}},async batch(statements){db.exec('BEGIN');try{const results=[];for(const s of statements)results.push(await s.run());db.exec('COMMIT');return results}catch(e){db.exec('ROLLBACK');throw e}}};
+const classFixture={classes:[{id:'test-class',name:'Test Class',skills:[1,2,3,4,5].map(slot=>({slot}))}],assetSources:{}};
+const source='const CLASS_DATA='+JSON.stringify(classFixture)+';\n'+fs.readFileSync('worker/class-library.js','utf8')+'\n'+fs.readFileSync('worker/community.js','utf8')+'\n'+fs.readFileSync('worker/index.js','utf8');
+const {default:worker,digest}=await import('data:text/javascript;base64,'+Buffer.from(source+'\nexport {digest};').toString('base64'));
+const primary={image:'',id:'original',name:'Original',ultraId:'test-ultra',role:'DPS',primary:true,weapon:'Valiance',armor:'Lucky',helm:'Forge',cape:'Lament',combo:'Original combo',consumables:[]};
+db.prepare('INSERT INTO site_catalog VALUES (?,?,?)').run('catalog',JSON.stringify({builds:[primary],ultras:[{id:'test-ultra',name:'Test Ultra'}],admins:[],appliedContentUpdates:['researched-ultra-builds-20261116']}),5);
+const env={DB,BUCKET:{async put(){}}},token='a'.repeat(64),owner='danieljuca1183@gmail.com';db.prepare('INSERT INTO admin_accounts VALUES (?,?,?)').run(owner,'hash','salt');db.prepare('INSERT INTO admin_sessions VALUES (?,?,?)').run(await digest(token),owner,Date.now()+3600000);
+const req=(path,method='GET',body,admin=false,origin='https://site.test',ip='community-test')=>new Request('https://site.test'+path,{method,headers:{Origin:origin,'Content-Type':'application/json','CF-Connecting-IP':ip,...(admin?{Cookie:'__Host-cricus_session='+token}:{})},...(body!==undefined?{body:JSON.stringify(body)}:{})});
+const build={...primary,id:'attacker-picked',name:'Community Build',classId:'test-class',skillSequence:[2,2,'scroll-infinite',3,3,3,'scroll-loop'],comboScroll:'Scroll of Enrage',skillPhases:[{title:'Abertura',steps:[2,4],notes:'Preparar',repeat:false},{title:'Combo',steps:[2,3,'scroll-loop',4,5],notes:'Repetir no combate',repeat:true}],enhancementTiers:{starter:{weapon:'Wizard',armor:'Wizard',helm:'Wizard',cape:'Wizard'},endgame:{weapon:'Valiance',armor:'Wizard',helm:'Pneuma',cape:'Penitence'}},enhancementTier:'starter',primary:true,image:'/media/untrusted',description:'<script>alert(1)</script>',consumables:[{type:'tonic',name:'Fate Tonic'}]};
+assert.equal((await worker.fetch(req('/api/submissions'),env)).status,403);
+assert.equal((await worker.fetch(req('/api/submissions','POST',{build},false,'https://other.test'),env)).status,403);
+assert.equal((await worker.fetch(req('/api/submissions','POST',null),env)).status,400);
+assert.equal((await worker.fetch(req('/api/submissions','POST',{build,imageData:'data:image/png;base64,AAAA'},false,'https://site.test','image-ip'),env)).status,400);
+assert.equal((await worker.fetch(req('/api/submissions','POST',{build:{...build,role:'ADMIN'}}),env)).status,400);
+let response=await worker.fetch(req('/api/submissions','POST',{build,author:'<img src=x onerror=alert(1)>'}),env);assert.equal(response.status,201);const submission=await response.json();
+let catalog=await (await worker.fetch(req('/api/builds'),env)).json();assert.equal(catalog.builds.length,1);assert.deepEqual(catalog.builds[0],primary);
+const pending=await (await worker.fetch(req('/api/submissions','GET',undefined,true),env)).json();assert.equal(pending.submissions.length,1);assert.equal(pending.submissions[0].build.image,'');assert.equal(pending.submissions[0].build.primary,false);
+assert.equal(pending.submissions[0].build.description,'');assert.equal(pending.submissions[0].build.gear,'');
+assert.deepEqual(pending.submissions[0].build.skillSequence,[2,2,'scroll-infinite',3,3,3,'scroll-loop']);
+assert.deepEqual(pending.submissions[0].build.skillPhases,build.skillPhases);
+const publicForm=fs.readFileSync('public/community.html','utf8');assert(!publicForm.includes('id="admin-image"'));assert(!publicForm.includes('name="description"'));assert(!publicForm.includes('name="gear"'));const adminForm=fs.readFileSync('public/admin.html','utf8').split('id="ultras-panel"')[0];assert(!adminForm.includes('id="admin-image"'));assert(!adminForm.includes('name="description"'));assert(!adminForm.includes('name="gear"'));
+const path='/api/submissions/'+submission.id+'/review';assert.equal((await worker.fetch(req(path,'POST',{action:'approve',primary:true}),env)).status,403);
+assert.equal((await worker.fetch(req(path,'POST',{action:'approve',primary:true},true,'https://bad.test'),env)).status,403);
+response=await worker.fetch(req(path,'POST',{action:'approve',primary:true},true),env);assert.equal(response.status,200);const approval=await response.json();assert.equal(approval.builds.length,2);assert.equal(approval.builds[0].primary,false);assert.equal(approval.build.primary,true);assert.equal(approval.build.image,'');assert(approval.build.id.startsWith('community-'));
+assert.deepEqual(approval.build.skillSequence,[2,2,'scroll-infinite',3,3,3,'scroll-loop']);assert.deepEqual(approval.build.skillPhases,build.skillPhases);assert.equal(approval.build.classId,'test-class');assert.equal(approval.build.comboScroll,'Scroll of Enrage');assert.deepEqual(approval.build.enhancementTiers,build.enhancementTiers);assert.equal(approval.build.enhancementTier,'starter');
+assert.equal((await worker.fetch(req(path,'POST',{action:'approve'},true),env)).status,409);
+response=await worker.fetch(req('/api/submissions','POST',{build,author:'Other'},false,'https://site.test','second-ip'),env);const rejected=await response.json();assert.equal((await worker.fetch(req('/api/submissions/'+rejected.id+'/review','POST',{action:'reject'},true),env)).status,200);
+assert.equal((await (await worker.fetch(req('/api/builds'),env)).json()).builds.length,2);
+// A stale admin save cannot overwrite an approval; multiple primaries are rejected.
+assert.equal((await worker.fetch(req('/api/builds','PUT',{version:5,builds:[primary]},true),env)).status,409);
+catalog=await (await worker.fetch(req('/api/builds'),env)).json();assert.equal((await worker.fetch(req('/api/builds','PUT',{version:catalog.version,builds:catalog.builds.map(b=>({...b,primary:true}))},true),env)).status,400);
+// Orphaned destinations cannot be approved.
+response=await worker.fetch(req('/api/submissions','POST',{build},false,'https://site.test','third-ip'),env);const orphan=await response.json();const row=db.prepare('SELECT value FROM site_catalog').get();const content=JSON.parse(row.value);content.ultras=[];db.prepare('UPDATE site_catalog SET value=?').run(JSON.stringify(content));assert.equal((await worker.fetch(req('/api/submissions/'+orphan.id+'/review','POST',{action:'approve'},true),env)).status,400);
+// Repeated invalid submissions also consume the hourly limit.
+for(let n=0;n<6;n++)response=await worker.fetch(req('/api/submissions','POST',{build:{}} ,false,'https://site.test','spam-ip'),env);assert.equal(response.status,429);
+console.log('Community: moderation isolation, auth/CSRF, approval/rejection, no duplicate approval, primary exclusivity, concurrency, orphan validation and rate limits passed.');

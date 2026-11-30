@@ -1,0 +1,9 @@
+.migration-private
+.env*
+!.env.example
+node_modules
+.git
+.openai
+tests
+generated
+site

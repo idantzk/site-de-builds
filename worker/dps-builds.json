@@ -1,0 +1,2695 @@
+{
+  "revision": "more-dps-20261125-v1",
+  "builds": [
+    {
+      "id": "dps-20261125-gram-chaos-shaper-class",
+      "name": "Chaos Shaper",
+      "classId": "chaos-shaper-class",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "DPS",
+      "secondaryRoles": [
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            2
+          ],
+          "notes": "Inicie no cristal e confira o proc da 2. Mire somente o cristal designado. Cada hit gera reflexão: pause se o HP cair e deixe a cura estabilizar. Balanceie os dois cristais para finalizá-los juntos.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — cristais",
+          "steps": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ],
+          "notes": "Após 2, escolha 3 se veio Unity ou 4 se veio Chaos. Renove com 5 apenas quando precisar. Mire somente o cristal designado. Cada hit gera reflexão: pause se o HP cair e deixe a cura estabilizar. Balanceie os dois cristais para finalizá-los juntos.",
+          "repeat": true
+        },
+        {
+          "title": "Unity",
+          "steps": [
+            2,
+            3
+          ],
+          "notes": "Com Unity, 3 aplica Paresis para dano do grupo; 4 é alternativa se você precisar do HoT. Só faça este ramo enquanto o ataque estiver liberado.",
+          "repeat": true
+        },
+        {
+          "title": "Chaos",
+          "steps": [
+            2,
+            4
+          ],
+          "notes": "Com Chaos, use 4 para Consonance. Use 3 no lugar se o grupo precisar do debuff defensivo. Só faça este ramo enquanto o ataque estiver liberado.",
+          "repeat": true
+        },
+        {
+          "title": "Realinhamento",
+          "steps": [
+            5,
+            2
+          ],
+          "notes": "Renove o buff da 5 e reconstrua as pilhas; ela remove seus efeitos específicos de 3/4. Na fase 2, só use na janela de dano liberada.",
+          "repeat": false
+        },
+        {
+          "title": "Quebra de guarda",
+          "steps": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "notes": "Fase 1: selecione Gramiel somente na chamada de Safeguard para ajudar a retirar a guarda de 20 hits; volte ao cristal assim que terminar.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt — cristais",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Alterne com o parceiro no cristal atribuído, na chamada de defesa quebrada. Não taunte livremente: um segundo stack de Grace Shattered é fatal.",
+          "repeat": false
+        },
+        {
+          "title": "Pausa — fase 2",
+          "steps": [],
+          "notes": "Pare os ataques quando o líder chamar e espere todos receberem Vendetta. Retome o dano apenas na janela liberada; não atravesse 70%, 40% ou 10% antes da hora.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — fase 2",
+          "steps": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ],
+          "notes": "Quando o líder liberar o burst, repita os ramos Unity/Chaos conforme os procs e as recargas. Pare novamente no limite combinado. A 5 pode renovar o crítico na janela liberada.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt — fase 2",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Cumpra sua posição na ordem. Receba os autos combinados, passe ao próximo e pare. Todos precisam de Vendetta antes do limite de HP; nunca acumule 5 stacks.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        5,
+        2
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "combo": "Composição / função: Chaos Shaper como DPS alternativo em equipe coordenada. Preserve curador, buffs e a ordem de taunt; a demonstração confirma o uso da classe neste Ultra.\n\nNão há Decay nas skills de Chaos Shaper. O combo continua condicional a Unity/Chaos; não reproduza os ramos como uma sequência cega. Controle os hits nos cristais e respeite todas as pausas da fase 2.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.youtube.com/watch?v=3nKr8Bu2qx8",
+        "https://aqwwiki.wikidot.com/chaos-shaper-class",
+        "https://aqwwiki.wikidot.com/gramiel-the-graceful",
+        "https://aqw.app/monsters/ultragramiel"
+      ]
+    },
+    {
+      "id": "dps-20261125-gram-verus-doomknight-class",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "DPS",
+      "secondaryRoles": [
+        "SUP",
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Atributos básicos não dispensam as chamadas nem o controle de alvo da 5.",
+        "early": "Spiral Carve é opção inicial; coordene procs de debuff com o grupo.",
+        "mid": "Forge básico e Penitence preservam HP para reflexão e autos.",
+        "endgame": "Preset conservador com Ravenous. A demonstração usa Anima/Vainglory; só troque para dano se a party sustentar sua sobrevivência."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Selecione o cristal antes de começar. Junte 10 Doom para ativar 5 nele, nunca em Gramiel na fase 1.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — cristais",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Use o ciclo de Doom/Unleashed Doom conforme as recargas. A 5 está liberada SOMENTE com o cristal selecionado. Mire somente o cristal designado. Cada hit gera reflexão: pause se o HP cair e deixe a cura estabilizar. Balanceie os dois cristais para finalizá-los juntos.",
+          "repeat": true
+        },
+        {
+          "title": "Quebra de guarda — sem 5",
+          "steps": [
+            1,
+            2,
+            4,
+            1
+          ],
+          "notes": "Na chamada da guarda, selecione Gramiel e ajude com 1/2/4 apenas. NÃO use 5: ela sempre aplica Decay, mesmo sem 10 Doom. Evite 3 nesta janela para não deixar DoT atingindo o chefe após Safeguard acabar. Volte ao cristal ao romper a guarda.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt — cristais",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Alterne com o parceiro no cristal atribuído, na chamada de defesa quebrada. Não taunte livremente: um segundo stack de Grace Shattered é fatal.",
+          "repeat": false
+        },
+        {
+          "title": "Pausa — fase 2",
+          "steps": [],
+          "notes": "Pare os ataques quando o líder chamar e espere todos receberem Vendetta. Retome o dano apenas na janela liberada; não atravesse 70%, 40% ou 10% antes da hora.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — fase 2",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Use este ciclo em Gramiel SOMENTE após a transformação e na janela de burst autorizada. A punição de Grace Ward por Decay pertence à fase 1. Não atravesse um limite antes de todos receberem Vendetta.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt — fase 2",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Cumpra sua posição na ordem. Receba os autos combinados, passe ao próximo e pare. Todos precisam de Vendetta antes do limite de HP; nunca acumule 5 stacks.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        2,
+        5,
+        2
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "combo": "Composição / função: VDK + LightCaster + Lord of Order + StoneCrusher. Alternativa documentada também: VDK + PCM + LoO + Legendary Hero.\n\nCRÍTICO: na fase 1, a 5 só pode atingir o cristal. NÃO use 5 em Gramiel, nem na quebra de guarda: Decay nele ativa Grace Ward. As skills de VDK são de alvo único; confirme a seleção antes de apertar 5. Na fase 2 a rotina de dano é liberada apenas por chamada.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.youtube.com/watch?v=gZaBiiDamU4",
+        "https://www.reddit.com/r/AQW/comments/1lmam6q/ultra_gramiel_beaten_early_strategy/",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class",
+        "https://aqwwiki.wikidot.com/gramiel-the-graceful",
+        "https://aqwwiki.wikidot.com/grace-crystal"
+      ]
+    },
+    {
+      "id": "dps-20261125-gram-chrono-shadowslayer-class",
+      "name": "Chrono ShadowSlayer",
+      "classId": "chrono-shadowslayer-class",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "DPS",
+      "secondaryRoles": [
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Valiance / Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Valiance / Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Uma classe de HP baixo exige cura e controle de reflexão neste encontro.",
+        "early": "Awe Blast é entrada de equipamento; combine o debuff com os suportes.",
+        "mid": "Forge básico/Penitence preserva HP. Não copie Vim/Examen de um setup de DPS livre.",
+        "endgame": "Valiance ou Ravenous sem depender de Gunslinger. O objetivo aqui é controle e sobrevivência, não recorde de tempo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            3,
+            4,
+            3,
+            4,
+            5,
+            2
+          ],
+          "notes": "Comece no cristal atribuído e use a 3 para suporte de HP. Não entre em Gunslinger na fase dos cristais.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — cristais",
+          "steps": [
+            3,
+            4,
+            3,
+            4,
+            5,
+            2
+          ],
+          "notes": "Ciclo conservador: combine 3/4 até 4 Rifts, use 5 e recarregue. Mire somente o cristal designado. Cada hit gera reflexão: pause se o HP cair e deixe a cura estabilizar. Balanceie os dois cristais para finalizá-los juntos. O HoT da 3 ajuda, mas não substitui o curador.",
+          "repeat": true
+        },
+        {
+          "title": "Quebra de guarda",
+          "steps": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "notes": "Só na chamada de Safeguard, selecione Gramiel e ajude com disparos controlados da 1. Pare quando a guarda cair e volte ao cristal. Não use esta sequência como spam fora da janela.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt — cristais",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Alterne com o parceiro no cristal atribuído, na chamada de defesa quebrada. Não taunte livremente: um segundo stack de Grace Shattered é fatal.",
+          "repeat": false
+        },
+        {
+          "title": "Pausa — fase 2",
+          "steps": [],
+          "notes": "Pare os ataques quando o líder chamar e espere todos receberem Vendetta. Retome o dano apenas na janela liberada; não atravesse 70%, 40% ou 10% antes da hora.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — fase 2",
+          "steps": [
+            4,
+            4,
+            4,
+            4,
+            5,
+            2
+          ],
+          "notes": "Na janela de dano liberada, gere 4 Rifts, use 5 e recarregue. Pare imediatamente no limite combinado. Gunslinger foi omitido desta build para facilitar o controle de HP do chefe.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt — fase 2",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Cumpra sua posição na ordem. Receba os autos combinados, passe ao próximo e pare. Todos precisam de Vendetta antes do limite de HP; nunca acumule 5 stacks.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        2,
+        3,
+        4,
+        3,
+        4,
+        5,
+        2
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "combo": "Composição / função: Chrono ShadowSlayer como DPS de uma equipe com cura contínua e taunts coordenados. Não copie uma composição de speedrun sem a cobertura defensiva necessária.\n\nA munição e os Rifts continuam importantes, mas os cristais refletem cada hit. Não use Gunslinger nem spam de 1 nos cristais: muitos disparos podem matar você. A esquiva não neutraliza a reflexão. Na fase 2, preserve as pausas e os limites de HP.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.youtube.com/watch?v=LekEuqIP3dw",
+        "https://aqwwiki.wikidot.com/chrono-shadowslayer-class",
+        "https://aqwwiki.wikidot.com/gramiel-the-graceful",
+        "https://aqwwiki.wikidot.com/grace-crystal"
+      ]
+    },
+    {
+      "id": "dps-20261125-gram-guardian-class",
+      "name": "Guardian",
+      "classId": "guardian-class",
+      "ultraId": "8e04f70d-5b3b-423c-a3b4-788be579440f",
+      "role": "DPS",
+      "secondaryRoles": [
+        "SUP",
+        "TAUNTER"
+      ],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Treine Guardian Spirit, cura e o gasto de HP antes de acelerar o ciclo.",
+        "early": "Spiral Carve interage com a 2; Awe Blast é alternativa coordenada com a equipe.",
+        "mid": "Ravenous é a peça avançada de dano; Forge/Penitence privilegia HP e defesa.",
+        "endgame": "Conjunto seguro de grupo. Não há obrigação de trocar para Vim/Vainglory quando o encontro pune hits e perdas de HP."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "scroll",
+          "name": "Scroll of Enrage"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5
+          ],
+          "notes": "Prepare 20 Guardian Spirit com 2 antes do combate. Comece no cristal atribuído, com HP alto.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — cristais",
+          "steps": [
+            3,
+            5,
+            3,
+            2,
+            3,
+            5,
+            3,
+            2
+          ],
+          "notes": "Repita respeitando recargas e o ritmo dos cristais. A 2 cura e converte elementos em buffs; a 5 usa Guardian Spirit. Mire somente o cristal designado. Cada hit gera reflexão: pause se o HP cair e deixe a cura estabilizar. Balanceie os dois cristais para finalizá-los juntos.",
+          "repeat": true
+        },
+        {
+          "title": "Quebra de guarda",
+          "steps": [
+            1,
+            3,
+            1,
+            3
+          ],
+          "notes": "Fase 1: ataque Gramiel apenas na chamada de Safeguard. Use 1/3 para a contagem de hits; preserve 5 para depois e volte ao cristal assim que a guarda romper.",
+          "repeat": false
+        },
+        {
+          "title": "Taunt — cristais",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Alterne com o parceiro no cristal atribuído, na chamada de defesa quebrada. Não taunte livremente: um segundo stack de Grace Shattered é fatal.",
+          "repeat": false
+        },
+        {
+          "title": "Pausa — fase 2",
+          "steps": [],
+          "notes": "Pare os ataques quando o líder chamar e espere todos receberem Vendetta. Retome o dano apenas na janela liberada; não atravesse 70%, 40% ou 10% antes da hora.",
+          "repeat": false
+        },
+        {
+          "title": "Combo — fase 2",
+          "steps": [
+            3,
+            5,
+            3,
+            2,
+            3,
+            5,
+            3,
+            2
+          ],
+          "notes": "Só use o ciclo completo depois da transformação e na janela de dano liberada. A 5 também reduz sua defesa: mantenha HP e buffs. Não passe o limite de HP antes de todos obterem Vendetta.",
+          "repeat": true
+        },
+        {
+          "title": "Taunt — fase 2",
+          "steps": [
+            "scroll-loop"
+          ],
+          "notes": "Cumpra sua posição na ordem. Receba os autos combinados, passe ao próximo e pare. Todos precisam de Vendetta antes do limite de HP; nunca acumule 5 stacks.",
+          "repeat": false
+        },
+        {
+          "title": "Recurso / cura",
+          "steps": [
+            2,
+            4
+          ],
+          "notes": "A 2 ajuda a recuperar o grupo. A 4 troca HP por mana: use só com HP acima de 75% e sem dano letal iminente. Não encaixe 4 em spam.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        5
+      ],
+      "comboScroll": "Scroll of Enrage",
+      "combo": "Composição / função: Guardian como DPS com cura secundária em equipe coordenada. Mantenha a cobertura de buffs/cura e a ordem dos quatro taunters.\n\nGuardian pode ajudar a curar sem atacar com 2. A troca de HP da 4 não deve ser feita com pouca vida ou perto de queda de HP. O ciclo 3/5/3/2 só fica liberado no alvo certo e na fase de burst; pare quando o líder chamar.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.youtube.com/watch?v=viVeDsaQpf4",
+        "https://aqwwiki.wikidot.com/guardian-class",
+        "https://vanaheim.app/guides/guardian-127033",
+        "https://aqwwiki.wikidot.com/gramiel-the-graceful"
+      ]
+    },
+    {
+      "id": "dps-20261125-dage-great-thief",
+      "name": "Great Thief",
+      "classId": "great-thief",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Health Vamp",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Dauntless",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare 3 e inicie o dano. NÃO use 4: Coin Flip pode aplicar HoT e matar você sob Noxious Decay.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            2,
+            5,
+            2,
+            2,
+            3,
+            2,
+            5
+          ],
+          "notes": "Repita 3/2/5 conforme as recargas, deixando o auto-ataque ativo para Health Vamp/Dauntless. Nunca inclua 4 neste ciclo. A esquiva de3 não evita os golpes inevitáveis de Dage.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        3,
+        2,
+        5
+      ],
+      "combo": "Alternativa de DPS documentada para Dage. A composição ainda precisa de um taunter que mantenha os autos concentrados, um Decay para os magos e os buffs de LoO. Não dependa do heal passivo por esquiva: Dage tem ataques inevitáveis. Coin Flip(4) fica proibida mesmo que o outro resultado pudesse recuperar mana.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1adlklk",
+        "https://aqwwiki.wikidot.com/great-thief",
+        "https://aqw.app/monsters/ultradage"
+      ]
+    },
+    {
+      "id": "dps-20261125-dage-void-highlord-class",
+      "name": "Void Highlord",
+      "classId": "void-highlord-class",
+      "ultraId": "377be92a-d21b-450a-9b77-0732862e482e",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "Requer Dauntless e a aura Cannot Heal ativa. Esta variante está disponível somente em Endgame.",
+      "weapon": "Dauntless",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "endgame": {
+          "weapon": "Dauntless",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "endgame": "Configuração avançada: Dauntless obrigatório. Health Vamp não bloqueia os HoTs aleatórios da passiva. Não há presets Starter/Early/Mid seguros equivalentes desta estratégia."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            4,
+            5,
+            2,
+            3
+          ],
+          "notes": "SOMENTE com Dauntless e Cannot Heal ativo. A 2 deve ativar o proc antes das outras skills; confira a aura. Não inicie o ciclo sob Noxious Decay sem essa proteção.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            4,
+            3,
+            2,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Mantenha o proc de Dauntless pela2 antes de Cannot Heal expirar. A2 continua respeitando o cooldown do proc. As outras skills podem ativar a cura passiva de VHL: se a aura cair, interrompa o combo e restaure a proteção pela2 antes de continuar.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        2,
+        4,
+        5,
+        2,
+        3
+      ],
+      "combo": "Requer Dauntless e a aura Cannot Heal ativa. Esta variante está disponível somente em Endgame.\n\nDPS avançado documentado após o buff de VHL. Dauntless é requisito, pois qualquer skill não-auto pode ativar Insolent Fools(HoT). Não usar com o preset comum de Ravenous/Valiance nem interpretar Health Vamp como proteção contra a inversão. O taunter e o Decay dos magos continuam com a party; sobreviver e alcançar a zona iluminada têm prioridade.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1uzpsve/buffed_vhl_vs_ultra_dage_20s_kill/",
+        "https://www.youtube.com/watch?v=haMnPse330s",
+        "https://aqwwiki.wikidot.com/void-highlord-class",
+        "https://aqw.app/monsters/ultradage"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-verus-doomknight-class",
+      "name": "Verus DoomKnight",
+      "classId": "verus-doomknight-class",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            2,
+            3,
+            2,
+            5,
+            2
+          ],
+          "notes": "Prepare os buffs antes do ciclo. Aguarde as recargas; não execute tudo como um macro. A abertura parte de zero Doom; confira os stacks antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            2,
+            3,
+            5,
+            4,
+            2,
+            3,
+            4
+          ],
+          "notes": "Repita o ciclo respeitando as recargas e os estados: use 5 com 10 Doom para ativar Unleashed Doom. Durante Unleashed Doom, 5 concede Gathered Darkness; o próximo 2 favorece o dano crítico e o próximo 4 aumenta o dano. Não pressione 5 antes da condição só para seguir as setas.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        2,
+        5,
+        2
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://aqwwiki.wikidot.com/verus-doomknight-class"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-king-s-echo",
+      "name": "King's Echo",
+      "classId": "king-s-echo",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Examen",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Examen",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Examen",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "notes": "Carregue oito Residual Energy com3 e infunda a espada com5. Não use4 nesta função de DPS, para não puxar Focus sem combinar.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "notes": "Repita2 → oito3 →5 conforme recargas e mana. Renove o debuff da2 e mantenha a infusão. Não inclua4 livremente: o taunt do Executioner/Bowmaster já pertence aos suportes.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://aqwwiki.wikidot.com/king-s-echo"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-void-highlord-class",
+      "name": "Void Highlord",
+      "classId": "void-highlord-class",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Lament",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Lament"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            4,
+            5,
+            3
+          ],
+          "notes": "Ative o modo ofensivo e os buffs da 5. Não use 4 se a perda de HP deixar você vulnerável à próxima mecânica.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            4,
+            3,
+            4,
+            3,
+            5,
+            4,
+            3
+          ],
+          "notes": "Ciclo ofensivo: mantenha 4 e 3, renovando 5 na recarga. A 2 troca Unshackled pelo modo defensivo; ela não pertence ao spam de máximo dano.",
+          "repeat": true
+        },
+        {
+          "title": "Defensivo",
+          "steps": [
+            2,
+            5,
+            3,
+            2,
+            3
+          ],
+          "notes": "Se precisar tankar, use 2 em lugar de 4 para manter Shackled. O gasto de HP da 2 exige atenção; volte a 4 somente quando for seguro.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        4,
+        5,
+        3
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://www.youtube.com/watch?v=haMnPse330s",
+        "https://aqwwiki.wikidot.com/void-highlord-class"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-dragon-of-time-class",
+      "name": "Dragon of Time",
+      "classId": "dragon-of-time-class",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Elysium",
+      "armor": "Healer",
+      "helm": "Pneuma",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Healer",
+          "armor": "Healer",
+          "helm": "Healer",
+          "cape": "Healer"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Healer",
+          "helm": "Healer",
+          "cape": "Healer"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Healer",
+          "helm": "Hearty",
+          "cape": "Vainglory"
+        },
+        "endgame": {
+          "weapon": "Elysium",
+          "armor": "Healer",
+          "helm": "Pneuma",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            2,
+            3,
+            5,
+            4
+          ],
+          "notes": "Recupere HP com 3 antes da 5. A 4 encerra Convergence.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            2,
+            3,
+            5,
+            3,
+            4
+          ],
+          "notes": "Repita conforme as recargas. Use 3 para repor o HP gasto em 2/4; a 5 ganha dano com seu HP atual. Com Elysium, também pode usar 2 → 3 → 5 → 3 → 4 → 3.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        3,
+        2,
+        3,
+        5,
+        4
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://www.reddit.com/r/AQW/comments/1kah87g",
+        "https://aqwwiki.wikidot.com/dragon-of-time-class"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-great-thief",
+      "name": "Great Thief",
+      "classId": "great-thief",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Vigil"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare Stealth e comece o dano no Bowmaster quando a party estiver pronta.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            2,
+            5,
+            2,
+            2,
+            3,
+            2,
+            5
+          ],
+          "notes": "Renove3 e use2/5 conforme as recargas; os efeitos da2 são aleatórios. O roubo de vida via enhancement e a cura da party sustentam o dano.",
+          "repeat": true
+        },
+        {
+          "title": "HP / mana",
+          "steps": [
+            4
+          ],
+          "notes": "Use4 quando precisar de recursos. Os suportes continuam responsáveis pelos taunts; esta skill não substitui a cobertura do grupo.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        2,
+        5
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://aqwwiki.wikidot.com/great-thief"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-quantum-chronomancer-class",
+      "name": "Quantum Chronomancer",
+      "classId": "quantum-chronomancer-class",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [
+        "SUP"
+      ],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous / Valiance",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous / Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            3,
+            4,
+            2,
+            5
+          ],
+          "notes": "Ative 3 para buffar a party e sincronize a janela de 4 com o dano do grupo. Espere os autos acumularem Temporal Rift antes da 5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            4,
+            2,
+            5
+          ],
+          "notes": "Mantenha 2 e 3 ativos conforme recargas. Use 4 perto da 5 para explorar a janela curta de vulnerabilidade. Deixe os autos acumularem 4 Rifts; as setas não substituem os tempos de recarga.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        2,
+        3,
+        4,
+        2,
+        5
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day. QCM acrescenta buffs e uma janela de vulnerabilidade; combine4 com o burst do grupo. Não conta como curador/taunter no lugar de AP/LoO/LR.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://www.reddit.com/r/AQW/comments/1g8dtpi",
+        "https://aqwwiki.wikidot.com/quantum-chronomancer-class"
+      ]
+    },
+    {
+      "id": "dps-20261125-drago-interstellar-knight",
+      "name": "Interstellar Knight",
+      "classId": "interstellar-knight",
+      "ultraId": "bddf4309-381a-41e2-8113-7ae9f419f99b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Elysium",
+      "armor": "Wizard",
+      "helm": "Pneuma",
+      "cape": "Wizard",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Elysium",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "endgame": {
+          "weapon": "Elysium",
+          "armor": "Wizard",
+          "helm": "Pneuma",
+          "cape": "Wizard"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            5,
+            3,
+            2,
+            2,
+            5,
+            2,
+            2,
+            3,
+            5,
+            2,
+            2,
+            4
+          ],
+          "notes": "Comece 5 e 3 sem Temporal Shift no alvo; acumule 6 stacks da 2 antes da 4. Depois de 4, os stacks são consumidos.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            5,
+            3,
+            2,
+            2,
+            5,
+            2,
+            2,
+            3,
+            5,
+            2,
+            2,
+            4
+          ],
+          "notes": "Repita o ciclo completo: 5 e 3 sem stacks aplicam as versões mais fortes; 2 gera 6 stacks para o DoT da 4. Aguarde recargas e não reaplique 2 antes do 5→3 que vem após a 4.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        5,
+        3,
+        2,
+        2,
+        5,
+        2,
+        2,
+        3,
+        5,
+        2,
+        2,
+        4
+      ],
+      "combo": "Variante de DPS com LoO + AP + LR: os suportes devem combinar todos os taunts antes de iniciar (AP/LoO no Executioner e LR no Bowmaster). O DPS foca Bowmaster → Executioner → Drago, sem roubar Focus da chamada. O sobrevivente se cura totalmente quando o parceiro morre; não desperdice dano nele antes da troca. Não existe proteção por taunt contra Triple Shot/Execution, nem contra Judgement Day. IK concentra dano em DoT e precisa completar os stacks antes da4; mantenha o ciclo sem reiniciar a contagem a cada troca de alvo.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqw.app/monsters/ultradrago",
+        "https://www.reddit.com/r/AQW/comments/1s3mvyn/beginners_guide_to_ultras/",
+        "https://www.reddit.com/r/AQW/comments/1g8dtpi",
+        "https://aqwwiki.wikidot.com/interstellar-knight"
+      ]
+    },
+    {
+      "id": "dps-20261125-astral-scion-of-flames-class",
+      "name": "Scion of Flames — DPS",
+      "classId": "scion-of-flames-class",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Wizard",
+      "helm": "Pneuma",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Wizard",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Wizard",
+          "helm": "Wizard",
+          "cape": "Wizard"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Wizard",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Wizard",
+          "helm": "Pneuma",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base mágica para aprender as flames; não garante cumprir o DPS do chefe.",
+        "early": "Primeiro proc de arma sem Forge. Mantenha a rotação e os buffs corretos.",
+        "mid": "Valiance com elmo Forge preserva mais vida; Penitence favorece sobrevivência.",
+        "endgame": "Ravenous favorece dano de grupo. Pneuma pode ser trocado por Forge se o HP ficar insuficiente; não use uma troca de elmo para compensar falhas nas mecânicas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Sage Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Malevolence"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            1,
+            2,
+            2,
+            2,
+            3
+          ],
+          "notes": "1 não é autoataque: fortalece a próxima flame. Abra 1→2, acumule três Black Flames e consuma com 3. Aguarde a recarga de 1 para preparar 1→3.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            1,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            5,
+            1,
+            3,
+            2,
+            2,
+            2,
+            5
+          ],
+          "notes": "Ciclo de DPS: alterne 1→2 e 1→3 para manter Decomposing/Purifying Flames. Com Decomposing ativo, acumule três usos de 2 antes de consumir com 3 ou 5. Respeite a recarga de 1 e não gaste a habilidade fortalecida na flame errada; as setas não são um macro.",
+          "repeat": true
+        },
+        {
+          "title": "Sustentação",
+          "steps": [
+            4
+          ],
+          "notes": "Use 4 para sobreviver às janelas de dano. Este conjunto é DPS: a cura de grupo exige Transcending Flames (1→5), que muda a rotação e deve ser combinada com a party.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "combo": "Composição / função: Scion of Flames ocupa um slot de DPS do grupo de sete; LR/VDK alternam os taunts e LoO/LH ou outro curador recuperam após Behold.\n\nDPS mágico com flames ofensivas, mantendo a dupla de taunt LR/VDK e os curadores. Saia das zonas letais; esta variante não substitui o curador principal e não se anuncia como build de suporte.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/scion-of-flames-class",
+        "https://www.aq.com/gamedesignnotes/aqw-05may26-2026classpreview-10340",
+        "https://www.youtube.com/watch?v=bN9k7hXm80I",
+        "https://www.reddit.com/r/AQW/comments/1tme8ff/every_meta_support_in_the_game_and_their_roles/"
+      ]
+    },
+    {
+      "id": "dps-20261125-speaker-sentinel",
+      "name": "Sentinel",
+      "classId": "sentinel",
+      "ultraId": "ultra-speaker",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Equipamento básico para dominar Offensive Stance e Doctrine; não garante o DPS dos Ultras.",
+        "early": "Awe Blast ajuda a party enquanto você progride para Forge.",
+        "mid": "Valiance com Forge/Penitence é alternativa de segurança para aprender as mecânicas.",
+        "endgame": "Ravenous/Anima explora o dano físico. Vainglory somente onde a redução de cura for aceitável; use Lament ou Penitence nas variantes específicas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5
+          ],
+          "notes": "Ative Offensive Stance pela 3 e depois Venator Doctrine pela 4. Comece os ataques básicos e use 5 sem perder a janela ofensiva.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            3,
+            5,
+            3,
+            4,
+            3,
+            3,
+            5,
+            3
+          ],
+          "notes": "Priorize 3 nas recargas; renove 4 antes de seus 15 segundos acabarem e encaixe 5 quando disponível. A 4 custa HP: não se elimine ao usá-la com vida baixa. Mantenha os autos ativos, pois eles fornecem uma parte importante do dano.",
+          "repeat": true
+        },
+        {
+          "title": "Emergência",
+          "steps": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "notes": "2 troca para Defensive Stance. Use 4 para a Doctrine defensiva se precisar sobreviver; quando estabilizar, 3→4 volta ao modo ofensivo. A troca defensiva reduz o DPS.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        4,
+        5
+      ],
+      "combo": "Composição / função: Sentinel DPS + LR/LoO/AP com os três suportes assumindo o gráfico de taunts.\n\nDPS alternativo demonstrado no comparativo de Speaker; não assuma taunt por usar Sentinel. Preserve a Decay principal do grupo: sua redução de cura de 95% não é Decay completo.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/sentinel",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515",
+        "https://www.reddit.com/r/AQW/comments/1on2fmw/sentinel_is_an_insane_freebie_class_for_upholders/",
+        "https://www.reddit.com/r/AQW/comments/1gaiym4/sentinel_class/",
+        "https://www.reddit.com/r/AQW/comments/1rnvv94/ultra_speaker_status_post_ravenousfebruary_13_2026/"
+      ]
+    },
+    {
+      "id": "dps-20261125-drakath-sentinel",
+      "name": "Sentinel",
+      "classId": "sentinel",
+      "ultraId": "3d4939f6-db7c-4318-9800-f9d259be670b",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Equipamento básico para dominar Offensive Stance e Doctrine; não garante o DPS dos Ultras.",
+        "early": "Awe Blast ajuda a party enquanto você progride para Forge.",
+        "mid": "Valiance com Forge/Penitence é alternativa de segurança para aprender as mecânicas.",
+        "endgame": "Ravenous/Anima explora o dano físico. Vainglory somente onde a redução de cura for aceitável; use Lament ou Penitence nas variantes específicas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5
+          ],
+          "notes": "Ative Offensive Stance pela 3 e depois Venator Doctrine pela 4. Comece os ataques básicos e use 5 sem perder a janela ofensiva.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            3,
+            5,
+            3,
+            4,
+            3,
+            3,
+            5,
+            3
+          ],
+          "notes": "Priorize 3 nas recargas; renove 4 antes de seus 15 segundos acabarem e encaixe 5 quando disponível. A 4 custa HP: não se elimine ao usá-la com vida baixa. Mantenha os autos ativos, pois eles fornecem uma parte importante do dano.",
+          "repeat": true
+        },
+        {
+          "title": "Emergência",
+          "steps": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "notes": "2 troca para Defensive Stance. Use 4 para a Doctrine defensiva se precisar sobreviver; quando estabilizar, 3→4 volta ao modo ofensivo. A troca defensiva reduz o DPS.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        4,
+        5
+      ],
+      "combo": "Composição / função: Sentinel DPS + Frostval Barbarian + Legion Revenant + Lord of Order; FB é o curador principal.\n\nComposição de DPS documentada: defina o taunter dos marcos antes da luta. O debuff The Watch Eternal reduz evasão, mas a 5 consome stacks: mantenha a rotação e finalize na janela de 2M.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/sentinel",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515",
+        "https://www.reddit.com/r/AQW/comments/1on2fmw/sentinel_is_an_insane_freebie_class_for_upholders/",
+        "https://www.reddit.com/r/AQW/comments/1gaiym4/sentinel_class/",
+        "https://vanaheim.app/guides/champion-drakath-869656"
+      ]
+    },
+    {
+      "id": "dps-20261125-flibbi-sentinel",
+      "name": "Sentinel",
+      "classId": "sentinel",
+      "ultraId": "0939800e-ca2c-4066-b39d-6206b73c7a3d",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Vainglory",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Vainglory"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Equipamento básico para dominar Offensive Stance e Doctrine; não garante o DPS dos Ultras.",
+        "early": "Awe Blast ajuda a party enquanto você progride para Forge.",
+        "mid": "Valiance com Forge/Penitence é alternativa de segurança para aprender as mecânicas.",
+        "endgame": "Ravenous/Anima explora o dano físico. Vainglory somente onde a redução de cura for aceitável; use Lament ou Penitence nas variantes específicas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5
+          ],
+          "notes": "Ative Offensive Stance pela 3 e depois Venator Doctrine pela 4. Comece os ataques básicos e use 5 sem perder a janela ofensiva.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            3,
+            5,
+            3,
+            4,
+            3,
+            3,
+            5,
+            3
+          ],
+          "notes": "Priorize 3 nas recargas; renove 4 antes de seus 15 segundos acabarem e encaixe 5 quando disponível. A 4 custa HP: não se elimine ao usá-la com vida baixa. Mantenha os autos ativos, pois eles fornecem uma parte importante do dano.",
+          "repeat": true
+        },
+        {
+          "title": "Emergência",
+          "steps": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "notes": "2 troca para Defensive Stance. Use 4 para a Doctrine defensiva se precisar sobreviver; quando estabilizar, 3→4 volta ao modo ofensivo. A troca defensiva reduz o DPS.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        4,
+        5
+      ],
+      "combo": "Composição / função: Sentinel como DPS junto a LoO/LR e cura de grupo, sem Embrace/Grasp.\n\nThe Watch Eternal e o autoataque que não erra ajudam contra a evasão crescente. Não aplique Elemental Embrace/Grasp por outra classe. A redução de cura da 5 não é necessária para a mecânica.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/sentinel",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515",
+        "https://www.reddit.com/r/AQW/comments/1on2fmw/sentinel_is_an_insane_freebie_class_for_upholders/",
+        "https://www.reddit.com/r/AQW/comments/1gaiym4/sentinel_class/"
+      ]
+    },
+    {
+      "id": "dps-20261125-darkon-sentinel",
+      "name": "Sentinel",
+      "classId": "sentinel",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Lament",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Awe Blast",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Lament"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Equipamento básico para dominar Offensive Stance e Doctrine; não garante o DPS dos Ultras.",
+        "early": "Awe Blast ajuda a party enquanto você progride para Forge.",
+        "mid": "Valiance com Forge/Penitence é alternativa de segurança para aprender as mecânicas.",
+        "endgame": "Ravenous/Anima explora o dano físico. Vainglory somente onde a redução de cura for aceitável; use Lament ou Penitence nas variantes específicas."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5
+          ],
+          "notes": "Ative Offensive Stance pela 3 e depois Venator Doctrine pela 4. Comece os ataques básicos e use 5 sem perder a janela ofensiva.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            3,
+            5,
+            3,
+            4,
+            3,
+            3,
+            5,
+            3
+          ],
+          "notes": "Priorize 3 nas recargas; renove 4 antes de seus 15 segundos acabarem e encaixe 5 quando disponível. A 4 custa HP: não se elimine ao usá-la com vida baixa. Mantenha os autos ativos, pois eles fornecem uma parte importante do dano.",
+          "repeat": true
+        },
+        {
+          "title": "Emergência",
+          "steps": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "notes": "2 troca para Defensive Stance. Use 4 para a Doctrine defensiva se precisar sobreviver; quando estabilizar, 3→4 volta ao modo ofensivo. A troca defensiva reduz o DPS.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        4,
+        5
+      ],
+      "combo": "Composição / função: Sentinel DPS + LR + LoO + SC/PCM, com dupla de taunt designada.\n\nDPS alternativo listado pelo guia, exige cura bem coordenada e dano suficiente para a primeira fase. Não use Vainglory. Se a party ganhar inversão de crítico, interrompa o dano conforme a chamada.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/sentinel",
+        "https://www.aq.com/gamedesignnotes/AQW-Balance-PatchNotes-9515",
+        "https://www.reddit.com/r/AQW/comments/1on2fmw/sentinel_is_an_insane_freebie_class_for_upholders/",
+        "https://www.reddit.com/r/AQW/comments/1gaiym4/sentinel_class/",
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultradarkon"
+      ]
+    },
+    {
+      "id": "dps-20261125-astral-glaceran-warlord-frozen-heart-dps",
+      "name": "Glaceran Warlord — DPS",
+      "classId": "glaceran-warlord",
+      "ultraId": "8054f4ce-8ea2-4404-95e5-49f3204381c7",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Valiance",
+      "armor": "Lucky",
+      "helm": "Anima",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Anima",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion",
+          "name": "Potent Honor Potion"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5,
+            2,
+            3,
+            4,
+            5
+          ],
+          "notes": "Comece com Frozen Heart DESLIGADO para aplicar debuffs e Rally. Depois use 2 UMA vez para ligar Frozen Heart e montar os buffs ofensivos de 3/4/5.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5
+          ],
+          "notes": "Mantenha Frozen Heart LIGADO: 3/4/5 nas recargas, com os autos ativos para Skull Crusher. Não repita 2 no spam: ela desliga o modo e altera todas as skills. A perda de resistência exige que você respeite as janelas de cura e Behold.",
+          "repeat": true
+        },
+        {
+          "title": "Renovar debuffs",
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            2
+          ],
+          "notes": "Quando a party precisar renovar os efeitos do modo suporte: desligue 2, aplique 3/4/5, então religue 2 e retome o Combo. Confirme o estado de Frozen Heart antes de começar; não execute às cegas se já estiver desligado.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        4,
+        5,
+        2,
+        3,
+        4,
+        5
+      ],
+      "combo": "Composição / função: DPS complementar do grupo de sete, mantendo LR/VDK para taunts e LoO/LH ou outro curador.\n\nVariante ofensiva com Frozen Heart ligado; diferente do preset de SUP existente. Não é o curador do grupo e não substitui os taunters. Saia das zonas letais e confirme HP recuperado para Behold.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://aqwwiki.wikidot.com/glaceran-warlord",
+        "https://www.reddit.com/r/AQW/comments/1tme8ff/every_meta_support_in_the_game_and_their_roles/",
+        "https://www.youtube.com/watch?v=6Z8w-z55QZc",
+        "https://www.youtube.com/watch?v=bqXkAhj2ehM"
+      ]
+    },
+    {
+      "id": "dps-20261125-darkon-king-s-echo",
+      "name": "King's Echo",
+      "classId": "king-s-echo",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Examen",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Mana Vamp",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Examen",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Examen",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "notes": "Prepare a infusão da espada: acumule Residual Energy com a 3 e use 5 com os stacks prontos.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "notes": "Repita 2 → oito usos de 3 → 5 conforme as recargas e os stacks. Como DPS, não use 4 livremente: ela aplica Focus e pode quebrar a alternância dos taunters. Aguarde a cura combinada após a explosão.",
+          "repeat": true
+        }
+      ],
+      "skillSequence": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "combo": "Composição / função: King’s Echo DPS + Legion Revenant + Lord of Order + StoneCrusher/Paladin Chronomancer.\n\nDPS de grupo com cura e taunts coordenados. Não use Vainglory em nenhuma etapa; cumpra o limite da primeira fase e interrompa dano se a party receber inversão de crítico. Não copie o consumível Vigil de outros encontros.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://solarisaqw.lol/guides/ultra-weeklies/ultradarkon",
+        "https://aqwwiki.wikidot.com/king-s-echo",
+        "https://aqwwiki.wikidot.com/darkon-the-conductor"
+      ]
+    },
+    {
+      "id": "dps-20261125-darkon-great-thief",
+      "name": "Great Thief",
+      "classId": "great-thief",
+      "ultraId": "92ec1eb9-1235-4ddf-84b4-eaf8008cf362",
+      "role": "DPS",
+      "secondaryRoles": [],
+      "primary": false,
+      "image": "",
+      "gear": "",
+      "description": "",
+      "weapon": "Ravenous",
+      "armor": "Lucky",
+      "helm": "Forge",
+      "cape": "Penitence",
+      "enhancementTiers": {
+        "starter": {
+          "weapon": "Lucky",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "early": {
+          "weapon": "Spiral Carve",
+          "armor": "Lucky",
+          "helm": "Lucky",
+          "cape": "Lucky"
+        },
+        "mid": {
+          "weapon": "Valiance",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        },
+        "endgame": {
+          "weapon": "Ravenous",
+          "armor": "Lucky",
+          "helm": "Forge",
+          "cape": "Penitence"
+        }
+      },
+      "enhancementTier": "endgame",
+      "enhancementTierNotes": {
+        "starter": "Base de equipamento; confirme HP, composição e os requisitos do encontro.",
+        "early": "Alternativa inicial com efeito de arma. Combine procs e buffs com a party.",
+        "mid": "Configuração intermediária; priorize sobrevivência e execução antes de reduzir HP.",
+        "endgame": "Configuração avançada deste papel. Siga as condições e as pausas do combo."
+      },
+      "consumables": [
+        {
+          "type": "tonic",
+          "name": "Fate Tonic"
+        },
+        {
+          "type": "elixir",
+          "name": "Potent Battle Elixir"
+        },
+        {
+          "type": "potion-purple",
+          "name": "Felicitous Philtre"
+        }
+      ],
+      "skillPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            2,
+            5
+          ],
+          "notes": "Prepare Stealth e os buffs; deixe a cura e os taunters combinados antes de iniciar.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            2,
+            5,
+            2,
+            2,
+            3,
+            2,
+            5
+          ],
+          "notes": "Mantenha 3 e use 2/5 conforme as recargas; os efeitos da 2 são aleatórios. Use a 4 quando precisar de recursos, sem depender de esquiva contra golpes inevitáveis.",
+          "repeat": true
+        },
+        {
+          "title": "HP / mana",
+          "steps": [
+            4
+          ],
+          "notes": "Use 4 para recuperar recursos, especialmente após o dano que reduz o HP. Não dependa de esquiva para os golpes inevitáveis.",
+          "repeat": false
+        }
+      ],
+      "skillSequence": [
+        3,
+        2,
+        5
+      ],
+      "combo": "Composição / função: Great Thief DPS + Legion Revenant + Lord of Order + Paladin Chronomancer; variante com Scion of Flames curador exige a rotação de cura específica.\n\nDPS de grupo com cura e taunts coordenados. Não use Vainglory em nenhuma etapa; cumpra o limite da primeira fase e interrompa dano se a party receber inversão de crítico. Não copie o consumível Vigil de outros encontros.\n\nUse a abertura para preparar e repita a etapa de combo apropriada. Pausas, cura e taunt seguem a mecânica do chefe.",
+      "researchSources": [
+        "https://www.reddit.com/r/AQW/comments/1mzmt4x/whats_your_favorite_underdogunderrated_class/",
+        "https://www.reddit.com/r/AQW/comments/1y1y6vw/scion_of_flames_solo_carrying_heals_in_ultra/",
+        "https://aqwwiki.wikidot.com/great-thief",
+        "https://aqwwiki.wikidot.com/darkon-the-conductor"
+      ]
+    }
+  ],
+  "rolePatches": [
+    {
+      "id": "pilot-five-20261125-dage-cav",
+      "classId": "chaos-avenger"
+    },
+    {
+      "id": "pilot-five-20261125-dage-vdk",
+      "classId": "verus-doomknight-class"
+    },
+    {
+      "id": "expansion20-20261125-drago-deathknight-lord-merge",
+      "classId": "deathknight-lord-merge"
+    },
+    {
+      "id": "expansion20-20261125-astral-glaceran-warlord",
+      "classId": "glaceran-warlord",
+      "expectedRole": "SUP",
+      "expectedSecondaryRoles": [
+        "DPS"
+      ],
+      "expectedPhases": [
+        {
+          "title": "Abertura",
+          "steps": [
+            3,
+            4,
+            5
+          ],
+          "notes": "Prepare os buffs. Respeite as recargas e as chamadas da party.",
+          "repeat": false
+        },
+        {
+          "title": "Combo",
+          "steps": [
+            3,
+            4,
+            3,
+            5,
+            3,
+            4
+          ],
+          "notes": "Ciclo de SUPORTE com Frozen Heart DESLIGADO: repita 3 e 4 para debuffs, 5 para cura/buffs. A skill 2 é um interruptor, não spam; mantenha desligada para que 5 cure a party e o ataque básico aplique Cryopathy.",
+          "repeat": true
+        },
+        {
+          "title": "Cura",
+          "steps": [
+            5
+          ],
+          "notes": "Confirme Frozen Heart desligado antes de usar 5 para curar a party. Com o modo ligado, a skill vira cura própria e muda os buffs.",
+          "repeat": false
+        }
+      ],
+      "removeDps": true
+    }
+  ],
+  "variantIds": [
+    "dps-20261125-astral-glaceran-warlord-frozen-heart-dps"
+  ]
+}
